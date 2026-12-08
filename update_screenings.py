@@ -128,7 +128,7 @@ def get_target_weekend(reference_date=None):
     friday = today + datetime.timedelta(days=days_until_friday)
     saturday = friday + datetime.timedelta(days=1)
     sunday = friday + datetime.timedelta(days=2)
-    label = f"{friday.strftime('%b %d')} \u2013 {sunday.strftime('%b %d')}"
+    label = f"{friday.strftime('%B')} {friday.day} \u2013 {sunday.strftime('%B')} {sunday.day}"
     return today, {friday, saturday, sunday}, label
 
 
@@ -271,7 +271,7 @@ def format_weekend_showtimes(dated_pairs, max_per_day=6):
     for d in sorted(by_day.keys()):
         day_times = sorted(by_day[d], key=_parse_time_minutes)[:max_per_day]
         for t in day_times:
-            labels.append(f"{d.strftime('%a %b %d')}: {t}")
+            labels.append(f"{d.strftime('%A, %B')} {d.day}: {t}")
     return labels
 
 

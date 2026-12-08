@@ -1,34 +1,71 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-gel="neon-demon">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NYC Cinema Lab — Weekend Repertory Picks</title>
-  <meta name="description" content="Personalized NYC repertory and art-house cinema picks for the weekend, ranked by taste.">
+  <title>NYC Cinema Lab</title>
+  <meta name="description" content="Nocturnal NYC repertory & art-house screenings.">
 
-  <!-- Fonts -->
+  <!-- Fonts: High-contrast theatrical display + razor-sharp geometric + monospace -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Inter:wght@300;400;500;600&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
   <style>
-    :root {
-      --bg: #07080b;
-      --bg-elevated: #0d1016;
-      --card-bg: #0f1219;
-      --card-bg-hero: linear-gradient(135deg, rgba(229, 169, 60, 0.07) 0%, #0f1219 46%, #0c0f15 100%);
-      --card-border: rgba(243, 235, 215, 0.09);
-      --card-border-hover: rgba(243, 235, 215, 0.24);
-      --text: #f3ebd7;
-      --text-secondary: #bcc3d1;
-      --text-muted: #848c9e;
-      --accent: #e5a93c;
-      --accent-soft: rgba(229, 169, 60, 0.14);
-      --celluloid: #e05a47;
-      --celluloid-soft: rgba(224, 90, 71, 0.15);
-      --imax: #4ea1f3;
-      --imax-soft: rgba(78, 161, 243, 0.14);
-      --radius: 8px;
+    /* =====================================================================
+       NICOLAS WINDING REFN LIGHTING GELS
+       Three theatrical darkroom palettes: Neon Demon, Drive, Only God Forgives
+       ===================================================================== */
+    :root,
+    [data-gel="neon-demon"] {
+      --void: #040407;
+      --surface: #09090f;
+      --surface-2: #0e0d16;
+      --neon-1: #ff175c;        /* Neon Demon electric crimson-magenta */
+      --neon-2: #3b5bff;        /* deep ultraviolet cobalt */
+      --neon-glow: rgba(255, 23, 92, 0.42);
+      --neon-soft: rgba(255, 23, 92, 0.12);
+      --neon-2-glow: rgba(59, 91, 255, 0.24);
+      --ink: #f5eff2;
+      --ink-dim: #b4aab8;
+      --ink-muted: #6c6375;
+      --hairline: rgba(255, 235, 245, 0.09);
+      --hairline-hot: rgba(255, 23, 92, 0.45);
+      --gold: #f0b65c;
+    }
+
+    [data-gel="drive"] {
+      --void: #03050a;
+      --surface: #080b14;
+      --surface-2: #0d1220;
+      --neon-1: #ff2a9d;        /* Drive hot-pink title card */
+      --neon-2: #00e5ff;        /* LA nocturnal freeway cyan */
+      --neon-glow: rgba(255, 42, 157, 0.45);
+      --neon-soft: rgba(255, 42, 157, 0.12);
+      --neon-2-glow: rgba(0, 229, 255, 0.22);
+      --ink: #f2f4fa;
+      --ink-dim: #aeb8cc;
+      --ink-muted: #62708a;
+      --hairline: rgba(210, 230, 255, 0.09);
+      --hairline-hot: rgba(255, 42, 157, 0.48);
+      --gold: #00e5ff;
+    }
+
+    [data-gel="bangkok"] {
+      --void: #060304;
+      --surface: #0f0708;
+      --surface-2: #170a0c;
+      --neon-1: #e81123;        /* Only God Forgives blood red */
+      --neon-2: #f2a922;        /* sodium-vapor temple gold */
+      --neon-glow: rgba(232, 17, 35, 0.46);
+      --neon-soft: rgba(232, 17, 35, 0.13);
+      --neon-2-glow: rgba(242, 169, 34, 0.22);
+      --ink: #f7efe6;
+      --ink-dim: #c4b2a7;
+      --ink-muted: #7d645b;
+      --hairline: rgba(255, 230, 210, 0.09);
+      --hairline-hot: rgba(232, 17, 35, 0.5);
+      --gold: #f2a922;
     }
 
     * {
@@ -37,329 +74,614 @@
       padding: 0;
     }
 
+    html {
+      background: var(--void);
+      color: var(--ink);
+      scroll-behavior: smooth;
+    }
+
     body {
-      background-color: var(--bg);
-      background-image:
-        radial-gradient(ellipse 80% 45% at 50% -10%, rgba(229, 169, 60, 0.06), transparent 65%);
-      color: var(--text);
+      background-color: var(--void);
+      color: var(--ink);
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       min-height: 100vh;
-      padding: 2.5rem 1.5rem 5rem;
+      overflow-x: hidden;
       line-height: 1.55;
       -webkit-font-smoothing: antialiased;
+      transition: background-color 0.65s ease, color 0.5s ease;
     }
 
-    .container {
-      max-width: 1020px;
+    /* Ambient cinema wash — slow, dark, hypnotic */
+    .ambient-stage {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(ellipse 65% 42% at 18% -5%, var(--neon-soft), transparent 70%),
+        radial-gradient(ellipse 55% 40% at 88% 12%, var(--neon-2-glow), transparent 72%),
+        radial-gradient(ellipse 70% 35% at 50% 105%, var(--neon-soft), transparent 70%);
+      transition: background 0.75s ease;
+    }
+
+    /* Subtle 35mm film grain overlay */
+    .film-grain {
+      position: fixed;
+      inset: -50%;
+      width: 200%;
+      height: 200%;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0.038;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      animation: grainShift 7s steps(8) infinite;
+    }
+
+    @keyframes grainShift {
+      0%, 100% { transform: translate(0, 0); }
+      20% { transform: translate(-2%, 1.5%); }
+      40% { transform: translate(1.5%, -2%); }
+      60% { transform: translate(-1.5%, -1%); }
+      80% { transform: translate(2%, 1%); }
+    }
+
+    /* Cinemascope top bar */
+    .cinema-bar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(4, 4, 7, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .cinema-bar-inner {
+      max-width: 1120px;
       margin: 0 auto;
-    }
-
-    /* Masthead */
-    header {
-      padding-bottom: 1.75rem;
-      border-bottom: 1px solid var(--card-border);
-      margin-bottom: 1.5rem;
-    }
-
-    .eyebrow {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.7rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 0.5rem;
-    }
-
-    .header-row {
+      padding: 0.72rem 1.75rem;
       display: flex;
-      flex-wrap: wrap;
+      align-items: center;
       justify-content: space-between;
-      align-items: flex-end;
       gap: 1rem;
     }
 
-    h1 {
-      font-family: 'Instrument Serif', Georgia, serif;
-      font-size: clamp(2.6rem, 5.5vw, 4.4rem);
-      font-weight: 400;
-      letter-spacing: -0.02em;
-      line-height: 0.98;
-      color: #fff;
-    }
-
-    .meta-line {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.74rem;
-      color: var(--text-muted);
-      letter-spacing: 0.04em;
-      margin-top: 0.75rem;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem 1.25rem;
-    }
-
-    .meta-line span {
+    .brand-mark {
       display: inline-flex;
       align-items: center;
-      gap: 0.4rem;
+      gap: 0.65rem;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--ink-dim);
     }
 
-    .meta-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--accent);
-      display: inline-block;
+    .prism-icon {
+      width: 14px;
+      height: 14px;
+      stroke: var(--neon-1);
+      fill: none;
+      stroke-width: 1.5;
+      filter: drop-shadow(0 0 6px var(--neon-glow));
+      transition: stroke 0.5s ease, filter 0.5s ease;
     }
 
-    /* Filter Toolbar */
+    /* Lighting Gel Switcher */
+    .gel-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .gel-label {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.6rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-right: 0.35rem;
+    }
+
+    .gel-btn {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.6rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      background: transparent;
+      border: 1px solid transparent;
+      padding: 0.28rem 0.55rem;
+      cursor: pointer;
+      transition: color 0.25s ease, border-color 0.25s ease, text-shadow 0.25s ease;
+    }
+
+    .gel-btn:hover {
+      color: var(--ink);
+    }
+
+    .gel-btn.active {
+      color: var(--neon-1);
+      border-color: var(--hairline-hot);
+      text-shadow: 0 0 10px var(--neon-glow);
+    }
+
+    /* Main Stage */
+    .stage {
+      position: relative;
+      z-index: 10;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 3.5rem 1.75rem 6rem;
+    }
+
+    /* Opening Credits Masthead */
+    .masthead {
+      position: relative;
+      text-align: center;
+      padding: 1.5rem 0 3.25rem;
+    }
+
+    .masthead-prism {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.4rem;
+      position: relative;
+    }
+
+    .masthead-prism svg {
+      width: 44px;
+      height: 44px;
+      stroke: var(--neon-1);
+      fill: none;
+      stroke-width: 1.1;
+      filter: drop-shadow(0 0 14px var(--neon-glow));
+      animation: prismFloat 9s ease-in-out infinite;
+    }
+
+    @keyframes prismFloat {
+      0%, 100% { transform: translateY(0px) scale(1); opacity: 0.92; }
+      50% { transform: translateY(-4px) scale(1.04); opacity: 1; }
+    }
+
+    .masthead-kicker {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.38em;
+      text-transform: uppercase;
+      color: var(--neon-1);
+      text-shadow: 0 0 18px var(--neon-glow);
+      margin-bottom: 1rem;
+    }
+
+    h1.title-card {
+      font-family: 'Bodoni Moda', Georgia, serif;
+      font-size: clamp(2.8rem, 6.8vw, 5.4rem);
+      font-weight: 400;
+      font-style: italic;
+      letter-spacing: -0.02em;
+      line-height: 0.96;
+      color: #fff;
+      text-shadow:
+        0 0 38px var(--neon-soft),
+        0 10px 30px rgba(0, 0, 0, 0.85);
+    }
+
+    .weekend-display {
+      font-family: 'Space Mono', monospace;
+      font-size: clamp(0.8rem, 1.5vw, 0.98rem);
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--ink-dim);
+      margin-top: 1.35rem;
+    }
+
+    /* Anamorphic horizontal lens flare divider */
+    .anamorphic-flare {
+      position: relative;
+      height: 1px;
+      width: 100%;
+      margin: 2.25rem 0 1.75rem;
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        var(--hairline) 15%,
+        var(--neon-1) 50%,
+        var(--hairline) 85%,
+        transparent 100%
+      );
+      box-shadow: 0 0 18px var(--neon-glow);
+    }
+
+    .anamorphic-flare::after {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 120px;
+      height: 3px;
+      background: radial-gradient(circle, #fff 0%, var(--neon-1) 45%, transparent 100%);
+      filter: blur(2px);
+    }
+
+    /* Razor-thin Control Strip */
     .controls {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 0.75rem 1rem;
-      margin-bottom: 2rem;
-      padding: 0.85rem 1rem;
-      background: var(--bg-elevated);
-      border: 1px solid var(--card-border);
-      border-radius: var(--radius);
+      gap: 0.85rem 1.25rem;
+      margin-bottom: 3rem;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--hairline);
     }
 
     .control-group {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 0.45rem;
+      gap: 0.3rem 0.9rem;
     }
 
-    .pill {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.7rem;
-      letter-spacing: 0.04em;
-      color: var(--text-muted);
-      background: transparent;
-      border: 1px solid var(--card-border);
-      border-radius: 999px;
-      padding: 0.36rem 0.75rem;
+    .tab-btn {
+      position: relative;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      background: none;
+      border: none;
+      padding: 0.55rem 0.15rem;
       cursor: pointer;
-      transition: all 0.16s ease;
+      transition: color 0.25s ease, text-shadow 0.25s ease;
     }
 
-    .pill:hover {
-      color: var(--text);
-      border-color: var(--card-border-hover);
+    .tab-btn::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -0.62rem;
+      height: 2px;
+      background: var(--neon-1);
+      box-shadow: 0 0 10px var(--neon-glow);
+      transform: scaleX(0);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    .pill.active {
-      color: #0b0c10;
-      background: var(--accent);
-      border-color: var(--accent);
-      font-weight: 600;
+    .tab-btn:hover {
+      color: var(--ink);
     }
 
-    .pill.pill-celluloid.active {
-      background: var(--celluloid);
-      border-color: var(--celluloid);
+    .tab-btn.active {
       color: #fff;
+      text-shadow: 0 0 12px var(--neon-glow);
+    }
+
+    .tab-btn.active::after {
+      transform: scaleX(1);
+    }
+
+    .tab-btn.is-celluloid.active {
+      color: var(--gold);
+      text-shadow: 0 0 12px rgba(240, 182, 92, 0.45);
+    }
+
+    .tab-btn.is-celluloid.active::after {
+      background: var(--gold);
+      box-shadow: 0 0 10px rgba(240, 182, 92, 0.5);
     }
 
     .select-venue {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.7rem;
-      color: var(--text);
-      background: #090b10;
-      border: 1px solid var(--card-border);
-      border-radius: 6px;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.66rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-dim);
+      background: transparent;
+      border: 1px solid var(--hairline);
       padding: 0.38rem 0.7rem;
       cursor: pointer;
       outline: none;
+      transition: border-color 0.25s ease, color 0.25s ease;
     }
 
+    .select-venue option {
+      background: #0a0a10;
+      color: var(--ink);
+    }
+
+    .select-venue:hover,
     .select-venue:focus {
-      border-color: var(--accent);
+      border-color: var(--neon-1);
+      color: #fff;
     }
 
-    /* Ranked list */
-    .top-list {
+    /* =====================================================================
+       FILM REEL & CARDS
+       ===================================================================== */
+    .reel {
       display: flex;
       flex-direction: column;
-      gap: 1.35rem;
+      gap: 2.25rem;
     }
 
+    /* Cursor-lit Noir Card */
     .film-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: var(--radius);
-      overflow: hidden;
+      --mx: 50%;
+      --my: 50%;
+      position: relative;
+      background: linear-gradient(160deg, var(--surface-2) 0%, var(--surface) 100%);
+      border: 1px solid var(--hairline);
       display: grid;
-      grid-template-columns: 3.6rem 154px 1fr;
-      transition: border-color 0.2s ease, transform 0.2s ease;
+      grid-template-columns: 4.75rem 176px 1fr;
+      overflow: hidden;
+      transition: border-color 0.45s ease, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease;
+    }
+
+    .film-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(
+        520px circle at var(--mx) var(--my),
+        var(--neon-soft),
+        transparent 62%
+      );
+      opacity: 0;
+      transition: opacity 0.45s ease;
+      z-index: 1;
     }
 
     .film-card:hover {
-      border-color: var(--card-border-hover);
+      border-color: var(--hairline-hot);
+      box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.78),
+        0 0 36px -12px var(--neon-glow);
     }
 
-    /* #1 Hero Spotlight */
+    .film-card:hover::before {
+      opacity: 1;
+    }
+
+    /* #1 MAIN FEATURE — Cinemascope Hero Stage */
     .film-card.is-hero {
-      background: var(--card-bg-hero);
-      border-color: rgba(229, 169, 60, 0.34);
-      grid-template-columns: 4.2rem 204px 1fr;
+      grid-template-columns: 270px 1fr;
+      border-color: var(--hairline-hot);
+      background:
+        radial-gradient(ellipse 65% 80% at 15% 50%, var(--neon-soft), transparent 72%),
+        radial-gradient(ellipse 55% 70% at 95% 10%, var(--neon-2-glow), transparent 70%),
+        linear-gradient(135deg, #0c0912 0%, #06060b 100%);
+      box-shadow:
+        0 30px 90px rgba(0, 0, 0, 0.9),
+        0 0 60px -22px var(--neon-glow);
+      margin-bottom: 1rem;
     }
 
-    .film-card.is-hero:hover {
-      border-color: rgba(229, 169, 60, 0.58);
+    .hero-ghost-num {
+      position: absolute;
+      right: 1.5rem;
+      top: -1.4rem;
+      font-family: 'Bodoni Moda', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(7.5rem, 15vw, 13rem);
+      line-height: 0.85;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(255, 255, 255, 0.06);
+      pointer-events: none;
+      user-select: none;
+      z-index: 0;
     }
 
-    .rank-col {
+    /* Left Reel Index Column (#2..N) */
+    .reel-index {
+      position: relative;
+      z-index: 2;
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding-top: 1.45rem;
-      border-right: 1px solid rgba(243, 235, 215, 0.05);
-      background: rgba(0, 0, 0, 0.18);
+      justify-content: space-between;
+      padding: 1.65rem 0 1.4rem;
+      border-right: 1px solid var(--hairline);
+      background: rgba(0, 0, 0, 0.35);
     }
 
-    .rank-num {
-      font-family: 'Instrument Serif', Georgia, serif;
-      font-size: 2.15rem;
+    .reel-num {
+      font-family: 'Bodoni Moda', Georgia, serif;
+      font-style: italic;
+      font-size: 2.35rem;
       line-height: 1;
-      color: var(--text-muted);
+      color: var(--ink-muted);
+      transition: color 0.35s ease, text-shadow 0.35s ease;
     }
 
-    .film-card.is-hero .rank-num {
-      font-size: 2.8rem;
-      color: var(--accent);
+    .film-card:hover .reel-num {
+      color: var(--neon-1);
+      text-shadow: 0 0 16px var(--neon-glow);
     }
 
-    .poster-container {
+    .sprocket-ticks {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      opacity: 0.25;
+    }
+
+    .sprocket-ticks span {
+      width: 10px;
+      height: 5px;
+      border: 1px solid var(--ink-dim);
+      border-radius: 1px;
+    }
+
+    /* Poster Frame */
+    .poster-frame {
+      position: relative;
+      z-index: 2;
       width: 100%;
       aspect-ratio: 2 / 3;
-      background: #050609;
+      background: #030306;
       overflow: hidden;
-      align-self: stretch;
+      border-right: 1px solid var(--hairline);
     }
 
-    .poster-container img,
-    .poster-container svg {
+    .poster-frame img,
+    .poster-frame svg {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
+      filter: contrast(1.04) saturate(1.04);
+      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), filter 0.55s ease;
     }
 
+    .film-card:hover .poster-frame img {
+      transform: scale(1.04);
+      filter: contrast(1.08) saturate(1.1);
+    }
+
+    .poster-frame::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(
+        180deg,
+        transparent 60%,
+        rgba(4, 4, 7, 0.55) 100%
+      );
+    }
+
+    /* Card Content */
     .card-body {
-      padding: 1.4rem 1.6rem;
+      position: relative;
+      z-index: 2;
+      padding: 1.75rem 2rem;
       display: flex;
       flex-direction: column;
-      gap: 0.65rem;
+      gap: 0.8rem;
       min-width: 0;
     }
 
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.65rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: -0.15rem;
+    .film-card.is-hero .card-body {
+      padding: 2.35rem 2.6rem;
+      justify-content: center;
     }
 
-    .title-row {
+    .feature-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.64rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--neon-1);
+      text-shadow: 0 0 14px var(--neon-glow);
+    }
+
+    .feature-eyebrow::before {
+      content: '';
+      width: 24px;
+      height: 1px;
+      background: var(--neon-1);
+      box-shadow: 0 0 8px var(--neon-glow);
+    }
+
+    .title-block {
       display: flex;
       flex-wrap: wrap;
       align-items: baseline;
-      gap: 0.5rem 0.75rem;
+      gap: 0.5rem 0.85rem;
     }
 
     .film-title {
-      font-family: 'Instrument Serif', Georgia, serif;
-      font-size: 1.85rem;
-      line-height: 1.1;
+      font-family: 'Bodoni Moda', Georgia, serif;
+      font-size: clamp(1.75rem, 2.8vw, 2.25rem);
+      line-height: 1.06;
       font-weight: 400;
       color: #fff;
+      letter-spacing: -0.015em;
     }
 
     .film-card.is-hero .film-title {
-      font-size: 2.3rem;
+      font-size: clamp(2.3rem, 4.2vw, 3.4rem);
+      font-style: italic;
     }
 
     .film-meta {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      letter-spacing: 0.03em;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 0.45rem;
+      gap: 0.5rem;
     }
 
-    .meta-sep {
-      opacity: 0.4;
+    .meta-slash {
+      color: var(--neon-1);
+      opacity: 0.7;
     }
 
+    /* Badges */
     .badge {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.64rem;
-      letter-spacing: 0.06em;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.6rem;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
-      padding: 0.16rem 0.46rem;
-      border-radius: 4px;
+      padding: 0.18rem 0.52rem;
       display: inline-flex;
       align-items: center;
       white-space: nowrap;
     }
 
-    .badge-seen {
-      color: var(--text-muted);
-      border: 1px solid rgba(243, 235, 215, 0.2);
-    }
-
-    .badge-tier {
-      color: var(--accent);
-      background: var(--accent-soft);
-      border: 1px solid rgba(229, 169, 60, 0.28);
-    }
-
     .badge-celluloid {
-      color: #ff9a8a;
-      background: var(--celluloid-soft);
-      border: 1px solid rgba(224, 90, 71, 0.35);
-      font-weight: 600;
+      color: var(--gold);
+      border: 1px solid rgba(240, 182, 92, 0.5);
+      background: rgba(240, 182, 92, 0.08);
+      text-shadow: 0 0 10px rgba(240, 182, 92, 0.35);
     }
 
     .badge-imax {
-      color: #8cc5ff;
-      background: var(--imax-soft);
-      border: 1px solid rgba(78, 161, 243, 0.3);
-      font-weight: 500;
+      color: #7cd4ff;
+      border: 1px solid rgba(124, 212, 255, 0.4);
+      background: rgba(124, 212, 255, 0.07);
     }
 
     .badge-format {
-      color: var(--text-secondary);
-      background: rgba(243, 235, 215, 0.06);
-      border: 1px solid rgba(243, 235, 215, 0.12);
+      color: var(--ink-dim);
+      border: 1px solid var(--hairline);
     }
 
-    /* Why this pick rationale */
+    .badge-seen {
+      color: var(--ink-muted);
+      border: 1px solid var(--hairline);
+    }
+
+    /* Whispered Neon Rationale */
     .film-why {
-      font-size: 0.82rem;
-      color: #e9d9b4;
-      border-left: 2px solid var(--accent);
-      padding-left: 0.7rem;
-      line-height: 1.45;
-      margin: 0.1rem 0;
+      font-family: 'Bodoni Moda', Georgia, serif;
+      font-style: italic;
+      font-size: 1rem;
+      color: var(--ink);
+      border-left: 2px solid var(--neon-1);
+      padding-left: 0.85rem;
+      box-shadow: -8px 0 18px -10px var(--neon-glow);
+      line-height: 1.4;
     }
 
     .film-summary {
       font-size: 0.87rem;
-      color: var(--text-secondary);
-      line-height: 1.55;
+      color: var(--ink-dim);
+      line-height: 1.62;
+      max-width: 66ch;
       display: -webkit-box;
       -webkit-line-clamp: 3;
       -webkit-box-orient: vertical;
@@ -377,25 +699,26 @@
       border: none;
       padding: 0;
       align-self: flex-start;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.68rem;
-      letter-spacing: 0.06em;
-      color: var(--accent);
+      font-family: 'Space Mono', monospace;
+      font-size: 0.62rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--neon-1);
       cursor: pointer;
     }
 
     .summary-toggle:hover {
-      text-decoration: underline;
+      text-shadow: 0 0 10px var(--neon-glow);
     }
 
-    /* Venues & Day-grouped showtimes */
+    /* Venues & Full-Month Showtimes */
     .venues {
       display: flex;
       flex-direction: column;
-      gap: 0.85rem;
-      margin-top: 0.35rem;
-      border-top: 1px dashed var(--card-border);
-      padding-top: 0.9rem;
+      gap: 1rem;
+      margin-top: 0.5rem;
+      padding-top: 1.05rem;
+      border-top: 1px solid var(--hairline);
     }
 
     .venue-head {
@@ -404,180 +727,265 @@
       justify-content: space-between;
       align-items: center;
       gap: 0.4rem 0.75rem;
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.5rem;
     }
 
     .venue-left {
       display: inline-flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 0.5rem;
+      gap: 0.6rem;
     }
 
     .theater-link {
-      font-weight: 600;
-      font-size: 0.88rem;
-      color: var(--text);
+      font-weight: 500;
+      font-size: 0.9rem;
+      letter-spacing: 0.02em;
+      color: #fff;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
-      gap: 0.3rem;
-      transition: color 0.15s ease;
+      gap: 0.35rem;
+      transition: color 0.2s ease, text-shadow 0.2s ease;
     }
 
     .theater-link:hover {
-      color: var(--accent);
+      color: var(--neon-1);
+      text-shadow: 0 0 12px var(--neon-glow);
     }
 
     .theater-link .ext-arrow {
-      font-size: 0.75rem;
-      opacity: 0.55;
+      font-size: 0.74rem;
+      color: var(--neon-1);
+      opacity: 0.8;
     }
 
     .theater-loc {
-      color: var(--text-muted);
-      font-size: 0.7rem;
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.64rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
     }
 
     .day-rows {
       display: flex;
       flex-direction: column;
-      gap: 0.38rem;
+      gap: 0.45rem;
     }
 
     .day-row {
       display: flex;
       align-items: baseline;
-      gap: 0.6rem;
+      gap: 0.85rem;
       flex-wrap: wrap;
     }
 
     .day-label {
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'Space Mono', monospace;
       font-size: 0.66rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      min-width: 4.9rem;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      min-width: 11.5rem;
     }
 
     .showtime-chips {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.32rem;
+      gap: 0.4rem;
     }
 
     .showtime-chip {
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'Space Mono', monospace;
       font-size: 0.7rem;
-      color: var(--text);
-      background: #090b10;
-      padding: 0.24rem 0.52rem;
-      border-radius: 4px;
-      border: 1px solid rgba(243, 235, 215, 0.08);
+      color: var(--ink);
+      background: rgba(255, 255, 255, 0.025);
+      padding: 0.24rem 0.58rem;
+      border: 1px solid var(--hairline);
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .film-card:hover .showtime-chip {
+      border-color: rgba(255, 255, 255, 0.14);
     }
 
     .empty-state {
       text-align: center;
-      padding: 4.5rem 1.25rem;
-      color: var(--text-muted);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.85rem;
-      border: 1px dashed var(--card-border);
-      border-radius: var(--radius);
+      padding: 5.5rem 1.5rem;
+      color: var(--ink-muted);
+      font-family: 'Space Mono', monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      border: 1px solid var(--hairline);
     }
 
-    footer {
-      margin-top: 3.5rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--card-border);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.68rem;
-      color: var(--text-muted);
-      letter-spacing: 0.04em;
+    /* End-of-reel minimal sign-off */
+    .end-mark {
+      margin-top: 5rem;
       display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 0.5rem 1rem;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.25rem;
     }
 
-    @media (max-width: 720px) {
-      body {
-        padding: 1.75rem 1rem 4rem;
-      }
-      .film-card,
+    .end-mark .anamorphic-flare {
+      margin: 0;
+      opacity: 0.65;
+    }
+
+    .end-prism {
+      width: 20px;
+      height: 20px;
+      stroke: var(--neon-1);
+      fill: none;
+      stroke-width: 1.2;
+      opacity: 0.7;
+      filter: drop-shadow(0 0 8px var(--neon-glow));
+    }
+
+    /* Reveal animation */
+    @keyframes fadeRise {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .film-card {
+      animation: fadeRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    /* Mobile & Tablet */
+    @media (max-width: 820px) {
       .film-card.is-hero {
-        grid-template-columns: 2.75rem 112px 1fr;
+        grid-template-columns: 190px 1fr;
       }
-      .rank-num,
-      .film-card.is-hero .rank-num {
-        font-size: 1.6rem;
+      .film-card.is-hero .card-body {
+        padding: 1.5rem 1.6rem;
+      }
+      .film-card {
+        grid-template-columns: 3.4rem 136px 1fr;
       }
       .card-body {
-        padding: 1.05rem 1.1rem;
+        padding: 1.3rem 1.4rem;
       }
-      .film-title,
-      .film-card.is-hero .film-title {
-        font-size: 1.45rem;
+      .day-label {
+        min-width: 10rem;
       }
     }
 
-    @media (max-width: 500px) {
+    @media (max-width: 580px) {
+      .cinema-bar-inner {
+        padding: 0.65rem 1rem;
+      }
+      .gel-label {
+        display: none;
+      }
+      .stage {
+        padding: 2rem 1rem 4.5rem;
+      }
       .film-card,
       .film-card.is-hero {
-        grid-template-columns: 96px 1fr;
+        grid-template-columns: 1fr;
       }
-      .rank-col {
-        display: none;
+      .reel-index {
+        flex-direction: row;
+        padding: 0.75rem 1.15rem;
+        border-right: none;
+        border-bottom: 1px solid var(--hairline);
       }
-      .mobile-rank {
-        display: inline-block;
-        color: var(--accent);
-        font-family: 'JetBrains Mono', monospace;
-        font-size: 0.75rem;
-        margin-right: 0.4rem;
+      .sprocket-ticks {
+        flex-direction: row;
       }
-    }
-
-    @media (min-width: 501px) {
-      .mobile-rank {
-        display: none;
+      .poster-frame {
+        aspect-ratio: 16 / 10;
+        border-right: none;
+        border-bottom: 1px solid var(--hairline);
+      }
+      .poster-frame img {
+        object-position: center 22%;
+      }
+      .hero-ghost-num {
+        font-size: 6.5rem;
+        top: 0.2rem;
+        right: 0.8rem;
+      }
+      .day-label {
+        min-width: 100%;
       }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="eyebrow">NYC Cinema Lab</div>
-      <div class="header-row">
-        <h1>This Weekend in NYC</h1>
+  <div class="ambient-stage" aria-hidden="true"></div>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <nav class="cinema-bar" aria-label="Cinema controls">
+    <div class="cinema-bar-inner">
+      <div class="brand-mark">
+        <svg class="prism-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <polygon points="12,3 22,20 2,20"/>
+        </svg>
+        <span>NYC Cinema Lab</span>
       </div>
-      <div class="meta-line" id="metaLine"></div>
+      <div class="gel-switcher" role="group" aria-label="Lighting gel">
+        <span class="gel-label">Gel</span>
+        <button type="button" class="gel-btn active" data-gel="neon-demon">Neon Demon</button>
+        <button type="button" class="gel-btn" data-gel="drive">Drive</button>
+        <button type="button" class="gel-btn" data-gel="bangkok">Bangkok</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="stage">
+    <header class="masthead">
+      <div class="masthead-prism" aria-hidden="true">
+        <svg viewBox="0 0 48 48">
+          <polygon points="24,4 44,40 4,40"/>
+          <polygon points="24,14 35,34 13,34" opacity="0.45"/>
+        </svg>
+      </div>
+      <div class="masthead-kicker">Nocturnal Repertory Program</div>
+      <h1 class="title-card">This Weekend in New York</h1>
+      <div class="weekend-display" id="weekendLine"></div>
     </header>
+
+    <div class="anamorphic-flare" aria-hidden="true"></div>
 
     <section class="controls" id="controls" aria-label="Filter screenings" hidden>
       <div class="control-group" id="dayFilters"></div>
       <div class="control-group">
-        <button type="button" class="pill pill-celluloid" id="filmOnlyBtn">35mm / 70mm</button>
+        <button type="button" class="tab-btn is-celluloid" id="filmOnlyBtn">35mm / 70mm</button>
         <select class="select-venue" id="venueSelect" aria-label="Filter by theater">
           <option value="">All Theaters</option>
         </select>
-        <button type="button" class="pill active" id="scopeBtn">Top 10</button>
-        <button type="button" class="pill" id="watchedBtn">Show Watched</button>
+        <button type="button" class="tab-btn active" id="scopeBtn">Top 10</button>
+        <button type="button" class="tab-btn" id="watchedBtn">Watched</button>
       </div>
     </section>
 
-    <main id="list" class="top-list"></main>
+    <main id="list" class="reel"></main>
 
-    <footer>
-      <span>Hybrid taste ranker · Refreshed every Friday morning</span>
-      <span id="updatedAt"></span>
+    <footer class="end-mark" aria-hidden="true">
+      <div class="anamorphic-flare"></div>
+      <svg class="end-prism" viewBox="0 0 24 24">
+        <polygon points="12,3 22,20 2,20"/>
+      </svg>
     </footer>
   </div>
 
   <script>
+    const MONTH_FULL = {
+      Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April',
+      May: 'May', Jun: 'June', Jul: 'July', Aug: 'August',
+      Sep: 'September', Sept: 'September', Oct: 'October',
+      Nov: 'November', Dec: 'December',
+    };
+
+    const DAY_FULL = {
+      MON: 'Monday', TUE: 'Tuesday', WED: 'Wednesday',
+      THU: 'Thursday', FRI: 'Friday', SAT: 'Saturday', SUN: 'Sunday',
+    };
+
     const state = {
       payload: null,
       day: 'ALL',
@@ -595,12 +1003,59 @@
     const scopeBtn = document.getElementById('scopeBtn');
     const watchedBtn = document.getElementById('watchedBtn');
 
+    // Lighting gel switcher (persisted in localStorage)
+    const gelBtns = document.querySelectorAll('.gel-btn');
+    function applyGel(gel) {
+      document.documentElement.setAttribute('data-gel', gel);
+      gelBtns.forEach(b => b.classList.toggle('active', b.dataset.gel === gel));
+      try { localStorage.setItem('nyc-cinema-gel', gel); } catch (_) {}
+    }
+    try {
+      const savedGel = localStorage.getItem('nyc-cinema-gel');
+      if (savedGel && ['neon-demon', 'drive', 'bangkok'].includes(savedGel)) {
+        applyGel(savedGel);
+      }
+    } catch (_) {}
+    gelBtns.forEach(btn => btn.addEventListener('click', () => applyGel(btn.dataset.gel)));
+
     function esc(s) {
       return String(s == null ? '' : s)
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;');
+    }
+
+    function expandMonths(text) {
+      return String(text || '').replace(
+        /\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)\b\.?/g,
+        (_, m) => MONTH_FULL[m] || m
+      );
+    }
+
+    function formatDayLabel(rawDay) {
+      // Converts "Fri Dec 11" or "Fri December 11" -> "Friday, December 11"
+      const expanded = expandMonths(rawDay.trim());
+      const parts = expanded.split(/\s+/);
+      if (parts.length >= 2) {
+        const key = parts[0].slice(0, 3).toUpperCase();
+        if (DAY_FULL[key]) {
+          const rest = parts.slice(1).join(' ').replace(/\b0(\d)\b/g, '$1');
+          return `${DAY_FULL[key]}, ${rest}`;
+        }
+      }
+      return expanded;
+    }
+
+    function formatWeekendHeader(rawWeekend) {
+      // Converts "Dec 11 – Dec 13" -> "December 11 — December 13"
+      return expandMonths(rawWeekend)
+        .replace(/\b0(\d)\b/g, '$1')
+        .replace(/\s*[–-]\s*/g, ' — ');
+    }
+
+    function formatTimeChip(t) {
+      return String(t || '').trim().replace(/(am|pm)$/i, m => ' ' + m.toUpperCase());
     }
 
     function hashString(str) {
@@ -614,22 +1069,29 @@
 
     function buildFallbackSvg(title, director, year) {
       const palettes = [
-        { bg: '#0b080a', primary: '#e05a47', accent: '#e5a93c' },
-        { bg: '#080c12', primary: '#4ea1f3', accent: '#f3ebd7' },
-        { bg: '#0f0a07', primary: '#e5a93c', accent: '#c9d1e0' },
-        { bg: '#090e0e', primary: '#2ec4b6', accent: '#e5a93c' },
+        { bg: '#09040b', primary: '#ff175c', accent: '#f0b65c' },
+        { bg: '#040812', primary: '#00e5ff', accent: '#ff2a9d' },
+        { bg: '#100406', primary: '#e81123', accent: '#f2a922' },
+        { bg: '#070614', primary: '#3b5bff', accent: '#ff175c' },
       ];
       const p = palettes[hashString(title || '') % palettes.length];
-      const cleanTitle = esc((title || 'UNTITLED').toUpperCase().slice(0, 34));
+      const cleanTitle = esc((title || 'UNTITLED').toUpperCase().slice(0, 30));
       const cleanMeta = esc(`${(director || 'UNKNOWN').toUpperCase().slice(0, 22)} // ${year || ''}`);
-      const fontSize = cleanTitle.length > 20 ? 11 : 14;
+      const fontSize = cleanTitle.length > 18 ? 11 : 14;
       return `
         <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(title)}">
+          <defs>
+            <radialGradient id="g${hashString(title || 'x') % 997}" cx="50%" cy="38%" r="55%">
+              <stop offset="0%" stop-color="${p.primary}" stop-opacity="0.72"/>
+              <stop offset="100%" stop-color="${p.bg}" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
           <rect width="200" height="300" fill="${p.bg}"/>
-          <circle cx="100" cy="108" r="46" fill="${p.primary}" opacity="0.78"/>
-          <line x1="36" y1="204" x2="164" y2="204" stroke="${p.accent}" stroke-opacity="0.35" stroke-width="1"/>
-          <text x="100" y="236" font-family="Instrument Serif, Georgia, serif" font-size="${fontSize}" fill="#f3ebd7" text-anchor="middle">${cleanTitle}</text>
-          <text x="100" y="258" font-family="JetBrains Mono, monospace" font-size="7" fill="${p.accent}" text-anchor="middle">${cleanMeta}</text>
+          <rect width="200" height="300" fill="url(#g${hashString(title || 'x') % 997})"/>
+          <polygon points="100,56 148,142 52,142" fill="none" stroke="${p.primary}" stroke-width="1.2" opacity="0.9"/>
+          <line x1="30" y1="205" x2="170" y2="205" stroke="${p.primary}" stroke-opacity="0.45" stroke-width="1"/>
+          <text x="100" y="236" font-family="Bodoni Moda, Georgia, serif" font-style="italic" font-size="${fontSize}" fill="#f5eff2" text-anchor="middle">${cleanTitle}</text>
+          <text x="100" y="258" font-family="Space Mono, monospace" font-size="7" fill="${p.accent}" text-anchor="middle">${cleanMeta}</text>
         </svg>`;
     }
 
@@ -652,12 +1114,13 @@
       const groups = new Map();
       for (const raw of (showtimes || [])) {
         const idx = raw.indexOf(':');
-        const dayPart = idx > 0 ? raw.slice(0, idx).trim() : 'Showtimes';
+        const rawDay = idx > 0 ? raw.slice(0, idx).trim() : 'Showtimes';
         const timePart = idx > 0 ? raw.slice(idx + 1).trim() : raw.trim();
-        const shortDay = dayPart.split(/\s+/)[0].toUpperCase();
+        const shortDay = rawDay.split(/\s+/)[0].slice(0, 3).toUpperCase();
         if (activeDay !== 'ALL' && shortDay !== activeDay) continue;
-        if (!groups.has(dayPart)) groups.set(dayPart, []);
-        groups.get(dayPart).push(timePart);
+        const fullLabel = formatDayLabel(rawDay);
+        if (!groups.has(fullLabel)) groups.set(fullLabel, []);
+        groups.get(fullLabel).push(formatTimeChip(timePart));
       }
       return groups;
     }
@@ -668,7 +1131,7 @@
       for (const f of films) {
         for (const v of (f.venues || [])) {
           for (const st of (v.showtimes || [])) {
-            const d = st.split(/[\s:]+/)[0].toUpperCase();
+            const d = st.split(/[\s:]+/)[0].slice(0, 3).toUpperCase();
             if (order.includes(d)) found.add(d);
           }
         }
@@ -678,10 +1141,10 @@
 
     function renderDayPills(days) {
       const buttons = [{ key: 'ALL', label: 'All Weekend' }].concat(
-        days.map(d => ({ key: d, label: d[0] + d.slice(1).toLowerCase() }))
+        days.map(d => ({ key: d, label: DAY_FULL[d] || d }))
       );
       dayFiltersElem.innerHTML = buttons.map(b => `
-        <button type="button" class="pill ${state.day === b.key ? 'active' : ''}" data-day="${b.key}">
+        <button type="button" class="tab-btn ${state.day === b.key ? 'active' : ''}" data-day="${b.key}">
           ${b.label}
         </button>`).join('');
       dayFiltersElem.querySelectorAll('button').forEach(btn => {
@@ -691,6 +1154,10 @@
           renderList();
         });
       });
+    }
+
+    function padRank(n) {
+      return String(n).padStart(2, '0');
     }
 
     function renderList() {
@@ -712,7 +1179,7 @@
       const isDefaultView = state.day === 'ALL' && !state.venue && !state.celluloidOnly && !state.showAll;
 
       if (visible.length === 0) {
-        listElem.innerHTML = '<div class="empty-state">[ NO SCREENINGS MATCH YOUR FILTERS ]</div>';
+        listElem.innerHTML = '<div class="empty-state">No screenings match your selection</div>';
         return;
       }
 
@@ -727,8 +1194,8 @@
 
         const metaParts = [esc(film.director || 'Unknown')];
         if (film.year) metaParts.push(esc(film.year));
-        if (film.runtime) metaParts.push(`${esc(film.runtime)} min`);
-        if (film.genres && film.genres.length) metaParts.push(esc(film.genres.slice(0, 2).join(' / ')));
+        if (film.runtime) metaParts.push(`${esc(film.runtime)} MIN`);
+        if (film.genres && film.genres.length) metaParts.push(esc(film.genres.slice(0, 2).join(' · ')));
 
         const venuesMarkup = film.venues.map(v => {
           const dayMap = groupShowtimesByDay(v.showtimes, state.day);
@@ -758,20 +1225,42 @@
             </div>`;
         }).join('');
 
-        return `
-          <article class="film-card ${isHero ? 'is-hero' : ''}" data-title="${esc(film.title)}" data-director="${esc(film.director || '')}" data-year="${esc(film.year || '')}">
-            <div class="rank-col">
-              <div class="rank-num">${displayRank}</div>
-            </div>
-            <div class="poster-container">${posterMarkup}</div>
-            <div class="card-body">
-              ${isHero ? '<div class="hero-badge">&#9733; Top Pick of the Weekend</div>' : ''}
-              <div class="title-row">
-                <h2 class="film-title"><span class="mobile-rank">#${displayRank}</span>${esc(film.title)}</h2>
-                ${film.seen ? '<span class="badge badge-seen">Watched</span>' : ''}
-                ${film.match_tier === 'Strong Match' && !film.seen ? '<span class="badge badge-tier">Strong Match</span>' : ''}
+        const delayStyle = `style="animation-delay: ${Math.min(idx * 55, 450)}ms"`;
+
+        if (isHero) {
+          return `
+            <article class="film-card is-hero" ${delayStyle} data-title="${esc(film.title)}" data-director="${esc(film.director || '')}" data-year="${esc(film.year || '')}">
+              <div class="hero-ghost-num" aria-hidden="true">01</div>
+              <div class="poster-frame">${posterMarkup}</div>
+              <div class="card-body">
+                <div class="feature-eyebrow">Main Feature</div>
+                <div class="title-block">
+                  <h2 class="film-title">${esc(film.title)}</h2>
+                  ${film.seen ? '<span class="badge badge-seen">Watched</span>' : ''}
+                </div>
+                <div class="film-meta">${metaParts.join('<span class="meta-slash">/</span>')}</div>
+                ${film.why ? `<div class="film-why">${esc(film.why)}</div>` : ''}
+                ${film.summary ? `<p class="film-summary">${esc(film.summary)}</p>` : ''}
+                <div class="venues">${venuesMarkup}</div>
               </div>
-              <div class="film-meta">${metaParts.join('<span class="meta-sep">/</span>')}</div>
+            </article>`;
+        }
+
+        return `
+          <article class="film-card" ${delayStyle} data-title="${esc(film.title)}" data-director="${esc(film.director || '')}" data-year="${esc(film.year || '')}">
+            <div class="reel-index">
+              <div class="reel-num">${padRank(displayRank)}</div>
+              <div class="sprocket-ticks" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="poster-frame">${posterMarkup}</div>
+            <div class="card-body">
+              <div class="title-block">
+                <h2 class="film-title">${esc(film.title)}</h2>
+                ${film.seen ? '<span class="badge badge-seen">Watched</span>' : ''}
+              </div>
+              <div class="film-meta">${metaParts.join('<span class="meta-slash">/</span>')}</div>
               ${film.why ? `<div class="film-why">${esc(film.why)}</div>` : ''}
               ${film.summary ? `<p class="film-summary">${esc(film.summary)}</p>` : ''}
               <div class="venues">${venuesMarkup}</div>
@@ -779,7 +1268,16 @@
           </article>`;
       }).join('');
 
-      // Wire graceful poster fallback on broken TMDB images
+      // Interactive Refn neon spotlight tracking per card
+      listElem.querySelectorAll('.film-card').forEach(card => {
+        card.addEventListener('pointermove', e => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+        });
+      });
+
+      // Fallback SVG if poster image fails
       listElem.querySelectorAll('img[data-fallback="true"]').forEach(img => {
         img.addEventListener('error', () => {
           const card = img.closest('.film-card');
@@ -790,16 +1288,16 @@
         }, { once: true });
       });
 
-      // Add "More"/"Less" toggles only where summary is truncated
+      // Expand/collapse long synopses
       listElem.querySelectorAll('.film-summary').forEach(el => {
         if (el.scrollHeight > el.clientHeight + 2) {
           const btn = document.createElement('button');
           btn.type = 'button';
           btn.className = 'summary-toggle';
-          btn.textContent = 'MORE';
+          btn.textContent = 'Read More';
           btn.addEventListener('click', () => {
             const open = el.classList.toggle('expanded');
-            btn.textContent = open ? 'LESS' : 'MORE';
+            btn.textContent = open ? 'Less' : 'Read More';
           });
           el.after(btn);
         }
@@ -812,32 +1310,24 @@
         if (!res.ok) throw new Error('HTTP ' + res.status);
         state.payload = await res.json();
       } catch (e) {
-        listElem.innerHTML = '<div class="empty-state">[ SCREENING DATA UNAVAILABLE \u2014 CHECK BACK LATER ]</div>';
+        listElem.innerHTML = '<div class="empty-state">Screening program unavailable</div>';
         return;
       }
 
       const films = state.payload.films || [];
       if (films.length === 0) {
-        listElem.innerHTML = '<div class="empty-state">[ NO FILMS FOUND THIS WEEK ]</div>';
+        listElem.innerHTML = '<div class="empty-state">No screenings scheduled this weekend</div>';
         return;
+      }
+
+      const weekendLine = document.getElementById('weekendLine');
+      if (weekendLine && state.payload.weekend) {
+        weekendLine.textContent = formatWeekendHeader(state.payload.weekend);
       }
 
       const venues = Array.from(new Set(
         films.flatMap(f => (f.venues || []).map(v => v.theater)).filter(Boolean)
       )).sort();
-
-      const metaLine = document.getElementById('metaLine');
-      const metaItems = [];
-      if (state.payload.weekend) {
-        metaItems.push(`<span><span class="meta-dot"></span>Weekend of ${esc(state.payload.weekend)}</span>`);
-      }
-      metaItems.push(`<span>${films.length} films across ${venues.length} theaters</span>`);
-      metaLine.innerHTML = metaItems.join('');
-
-      const updatedEl = document.getElementById('updatedAt');
-      if (updatedEl && state.payload.generated_at) {
-        updatedEl.textContent = `Updated ${state.payload.generated_at}`;
-      }
 
       venueSelect.innerHTML = '<option value="">All Theaters</option>' +
         venues.map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join('');
@@ -859,7 +1349,7 @@
 
       scopeBtn.addEventListener('click', () => {
         state.showAll = !state.showAll;
-        scopeBtn.textContent = state.showAll ? `All (${films.length})` : 'Top 10';
+        scopeBtn.textContent = state.showAll ? 'All' : 'Top 10';
         scopeBtn.classList.toggle('active', !state.showAll);
         renderList();
       });

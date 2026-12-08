@@ -817,7 +817,23 @@
 
     @media (max-width: 580px) {
       .stage {
-        padding: 2.25rem 1rem 4.5rem;
+        padding: 1.75rem 1rem 4rem;
+      }
+      .masthead {
+        padding: 1rem 0 1.75rem;
+      }
+      h1.title-card {
+        font-size: 1.45rem;
+        letter-spacing: 0.22em;
+        text-indent: 0.22em;
+      }
+      .controls {
+        margin-bottom: 2rem;
+      }
+      .hero-title {
+        font-size: 1.55rem;
+        letter-spacing: 0.15em;
+        text-indent: 0.15em;
       }
       .hero-shrine {
         padding: 2.25rem 1.25rem 2rem;
@@ -874,7 +890,7 @@
         <select class="select-venue" id="venueSelect" aria-label="Filter by theater">
           <option value="">All Theaters</option>
         </select>
-        <button type="button" class="tab-btn active" id="scopeBtn">Top 10</button>
+        <button type="button" class="tab-btn active" id="scopeBtn">Top 9</button>
         <button type="button" class="tab-btn" id="watchedBtn" hidden>Watched</button>
       </div>
     </section>
@@ -1098,7 +1114,7 @@
         filtered.push({ ...film, venues: matchingVenues });
       }
 
-      const visible = state.showAll ? filtered : filtered.slice(0, 10);
+      const visible = state.showAll ? filtered : filtered.slice(0, 9);
       const isDefaultView = state.day === 'ALL' && !state.venue && !state.celluloidOnly && !state.showAll;
 
       if (visible.length === 0) {
@@ -1269,7 +1285,7 @@
 
       scopeBtn.addEventListener('click', () => {
         state.showAll = !state.showAll;
-        scopeBtn.textContent = state.showAll ? 'All' : 'Top 10';
+        scopeBtn.textContent = state.showAll ? 'All' : 'Top 9';
         scopeBtn.classList.toggle('active', !state.showAll);
         renderList();
       });

@@ -3,23 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Top 10 Films This Weekend</title>
+  <title>NYC Cinema Lab — Weekend Repertory Picks</title>
+  <meta name="description" content="Personalized NYC repertory and art-house cinema picks for the weekend, ranked by taste.">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <style>
     :root {
-      --bg: #07080a;
-      --card-bg: #0e1117;
-      --card-border: rgba(243, 235, 215, 0.08);
-      --card-border-hover: rgba(243, 235, 215, 0.22);
+      --bg: #07080b;
+      --bg-elevated: #0d1016;
+      --card-bg: #0f1219;
+      --card-bg-hero: linear-gradient(135deg, rgba(229, 169, 60, 0.07) 0%, #0f1219 46%, #0c0f15 100%);
+      --card-border: rgba(243, 235, 215, 0.09);
+      --card-border-hover: rgba(243, 235, 215, 0.24);
       --text: #f3ebd7;
-      --text-muted: #8b93a6;
+      --text-secondary: #bcc3d1;
+      --text-muted: #848c9e;
       --accent: #e5a93c;
-      --radius: 6px;
+      --accent-soft: rgba(229, 169, 60, 0.14);
+      --celluloid: #e05a47;
+      --celluloid-soft: rgba(224, 90, 71, 0.15);
+      --imax: #4ea1f3;
+      --imax-soft: rgba(78, 161, 243, 0.14);
+      --radius: 8px;
     }
 
     * {
@@ -30,48 +39,152 @@
 
     body {
       background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 80% 45% at 50% -10%, rgba(229, 169, 60, 0.06), transparent 65%);
       color: var(--text);
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       min-height: 100vh;
-      padding: 2.5rem 1.5rem 6rem;
-      line-height: 1.5;
+      padding: 2.5rem 1.5rem 5rem;
+      line-height: 1.55;
       -webkit-font-smoothing: antialiased;
     }
 
     .container {
-      max-width: 960px;
+      max-width: 1020px;
       margin: 0 auto;
     }
 
-    /* Header */
+    /* Masthead */
     header {
+      padding-bottom: 1.75rem;
       border-bottom: 1px solid var(--card-border);
-      padding-bottom: 2rem;
-      margin-bottom: 2.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .header-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
     }
 
     h1 {
       font-family: 'Instrument Serif', Georgia, serif;
-      font-size: clamp(2.5rem, 5vw, 4.2rem);
+      font-size: clamp(2.6rem, 5.5vw, 4.4rem);
       font-weight: 400;
       letter-spacing: -0.02em;
-      line-height: 1;
+      line-height: 0.98;
       color: #fff;
     }
 
     .meta-line {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
+      font-size: 0.74rem;
       color: var(--text-muted);
       letter-spacing: 0.04em;
       margin-top: 0.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.25rem;
+    }
+
+    .meta-line span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .meta-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    /* Filter Toolbar */
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      padding: 0.85rem 1rem;
+      background: var(--bg-elevated);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+    }
+
+    .control-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      background: transparent;
+      border: 1px solid var(--card-border);
+      border-radius: 999px;
+      padding: 0.36rem 0.75rem;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .pill:hover {
+      color: var(--text);
+      border-color: var(--card-border-hover);
+    }
+
+    .pill.active {
+      color: #0b0c10;
+      background: var(--accent);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .pill.pill-celluloid.active {
+      background: var(--celluloid);
+      border-color: var(--celluloid);
+      color: #fff;
+    }
+
+    .select-venue {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--text);
+      background: #090b10;
+      border: 1px solid var(--card-border);
+      border-radius: 6px;
+      padding: 0.38rem 0.7rem;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .select-venue:focus {
+      border-color: var(--accent);
     }
 
     /* Ranked list */
     .top-list {
       display: flex;
       flex-direction: column;
-      gap: 1.5rem;
+      gap: 1.35rem;
     }
 
     .film-card {
@@ -80,33 +193,52 @@
       border-radius: var(--radius);
       overflow: hidden;
       display: grid;
-      grid-template-columns: 3.5rem 150px 1fr;
-      transition: border-color 0.2s ease;
+      grid-template-columns: 3.6rem 154px 1fr;
+      transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
     .film-card:hover {
       border-color: var(--card-border-hover);
     }
 
-    .rank {
+    /* #1 Hero Spotlight */
+    .film-card.is-hero {
+      background: var(--card-bg-hero);
+      border-color: rgba(229, 169, 60, 0.34);
+      grid-template-columns: 4.2rem 204px 1fr;
+    }
+
+    .film-card.is-hero:hover {
+      border-color: rgba(229, 169, 60, 0.58);
+    }
+
+    .rank-col {
       display: flex;
-      align-items: flex-start;
-      justify-content: center;
-      padding-top: 1.4rem;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 1.45rem;
+      border-right: 1px solid rgba(243, 235, 215, 0.05);
+      background: rgba(0, 0, 0, 0.18);
+    }
+
+    .rank-num {
       font-family: 'Instrument Serif', Georgia, serif;
-      font-size: 2rem;
+      font-size: 2.15rem;
+      line-height: 1;
       color: var(--text-muted);
     }
 
-    .film-card:first-child .rank {
+    .film-card.is-hero .rank-num {
+      font-size: 2.8rem;
       color: var(--accent);
     }
 
     .poster-container {
-      width: 150px;
+      width: 100%;
       aspect-ratio: 2 / 3;
-      background: #030406;
+      background: #050609;
       overflow: hidden;
+      align-self: stretch;
     }
 
     .poster-container img,
@@ -118,32 +250,116 @@
     }
 
     .card-body {
-      padding: 1.4rem 1.5rem;
+      padding: 1.4rem 1.6rem;
       display: flex;
       flex-direction: column;
-      gap: 0.6rem;
+      gap: 0.65rem;
       min-width: 0;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: -0.15rem;
+    }
+
+    .title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.5rem 0.75rem;
     }
 
     .film-title {
       font-family: 'Instrument Serif', Georgia, serif;
-      font-size: 1.7rem;
-      line-height: 1.15;
+      font-size: 1.85rem;
+      line-height: 1.1;
       font-weight: 400;
       color: #fff;
+    }
+
+    .film-card.is-hero .film-title {
+      font-size: 2.3rem;
     }
 
     .film-meta {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.72rem;
       color: var(--text-muted);
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .meta-sep {
+      opacity: 0.4;
+    }
+
+    .badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.64rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.16rem 0.46rem;
+      border-radius: 4px;
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+    }
+
+    .badge-seen {
+      color: var(--text-muted);
+      border: 1px solid rgba(243, 235, 215, 0.2);
+    }
+
+    .badge-tier {
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(229, 169, 60, 0.28);
+    }
+
+    .badge-celluloid {
+      color: #ff9a8a;
+      background: var(--celluloid-soft);
+      border: 1px solid rgba(224, 90, 71, 0.35);
+      font-weight: 600;
+    }
+
+    .badge-imax {
+      color: #8cc5ff;
+      background: var(--imax-soft);
+      border: 1px solid rgba(78, 161, 243, 0.3);
+      font-weight: 500;
+    }
+
+    .badge-format {
+      color: var(--text-secondary);
+      background: rgba(243, 235, 215, 0.06);
+      border: 1px solid rgba(243, 235, 215, 0.12);
+    }
+
+    /* Why this pick rationale */
+    .film-why {
+      font-size: 0.82rem;
+      color: #e9d9b4;
+      border-left: 2px solid var(--accent);
+      padding-left: 0.7rem;
+      line-height: 1.45;
+      margin: 0.1rem 0;
     }
 
     .film-summary {
-      font-size: 0.85rem;
-      color: #b3bac9;
-      line-height: 1.5;
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
       display: -webkit-box;
       -webkit-line-clamp: 3;
       -webkit-box-orient: vertical;
@@ -160,131 +376,224 @@
       background: none;
       border: none;
       padding: 0;
-      margin-top: 0.3rem;
+      align-self: flex-start;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
-      letter-spacing: 0.04em;
+      font-size: 0.68rem;
+      letter-spacing: 0.06em;
       color: var(--accent);
       cursor: pointer;
     }
 
-    .summary-toggle:hover { text-decoration: underline; }
+    .summary-toggle:hover {
+      text-decoration: underline;
+    }
 
+    /* Venues & Day-grouped showtimes */
     .venues {
       display: flex;
       flex-direction: column;
-      gap: 0.6rem;
-      margin-top: 0.4rem;
+      gap: 0.85rem;
+      margin-top: 0.35rem;
       border-top: 1px dashed var(--card-border);
-      padding-top: 0.8rem;
+      padding-top: 0.9rem;
     }
 
     .venue-head {
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
-      align-items: baseline;
+      align-items: center;
+      gap: 0.4rem 0.75rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .venue-left {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
       gap: 0.5rem;
     }
 
-    .theater-name {
+    .theater-link {
       font-weight: 600;
-      font-size: 0.85rem;
+      font-size: 0.88rem;
       color: var(--text);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      transition: color 0.15s ease;
+    }
+
+    .theater-link:hover {
+      color: var(--accent);
+    }
+
+    .theater-link .ext-arrow {
+      font-size: 0.75rem;
+      opacity: 0.55;
     }
 
     .theater-loc {
       color: var(--text-muted);
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-family: 'JetBrains Mono', monospace;
+    }
+
+    .day-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 0.38rem;
+    }
+
+    .day-row {
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .day-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.66rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      min-width: 4.9rem;
     }
 
     .showtime-chips {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.35rem;
-      margin-top: 0.35rem;
+      gap: 0.32rem;
     }
 
     .showtime-chip {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.7rem;
-      color: var(--text-muted);
-      background: #090c10;
-      padding: 0.3rem 0.5rem;
-      border-radius: 3px;
-      border: 1px solid rgba(243, 235, 215, 0.04);
-    }
-
-    .seen-tag {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.65rem;
-      color: var(--text-muted);
-      border: 1px solid rgba(243, 235, 215, 0.18);
-      padding: 0.2rem 0.45rem;
+      color: var(--text);
+      background: #090b10;
+      padding: 0.24rem 0.52rem;
       border-radius: 4px;
-      letter-spacing: 0.05em;
-      align-self: flex-start;
+      border: 1px solid rgba(243, 235, 215, 0.08);
     }
 
     .empty-state {
       text-align: center;
-      padding: 5rem 1rem;
+      padding: 4.5rem 1.25rem;
       color: var(--text-muted);
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.9rem;
+      font-size: 0.85rem;
+      border: 1px dashed var(--card-border);
+      border-radius: var(--radius);
     }
 
     footer {
-      margin-top: 3rem;
+      margin-top: 3.5rem;
       padding-top: 1.5rem;
       border-top: 1px solid var(--card-border);
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.68rem;
       color: var(--text-muted);
       letter-spacing: 0.04em;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
     }
 
-    @media (max-width: 640px) {
-      .film-card {
-        grid-template-columns: 2.5rem 110px 1fr;
+    @media (max-width: 720px) {
+      body {
+        padding: 1.75rem 1rem 4rem;
       }
-      .poster-container {
-        width: 110px;
+      .film-card,
+      .film-card.is-hero {
+        grid-template-columns: 2.75rem 112px 1fr;
       }
-      .rank {
-        font-size: 1.4rem;
-        padding-top: 1.1rem;
+      .rank-num,
+      .film-card.is-hero .rank-num {
+        font-size: 1.6rem;
       }
       .card-body {
-        padding: 1rem;
+        padding: 1.05rem 1.1rem;
       }
-      .film-title {
-        font-size: 1.3rem;
+      .film-title,
+      .film-card.is-hero .film-title {
+        font-size: 1.45rem;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .film-card,
+      .film-card.is-hero {
+        grid-template-columns: 96px 1fr;
+      }
+      .rank-col {
+        display: none;
+      }
+      .mobile-rank {
+        display: inline-block;
+        color: var(--accent);
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.75rem;
+        margin-right: 0.4rem;
+      }
+    }
+
+    @media (min-width: 501px) {
+      .mobile-rank {
+        display: none;
       }
     }
   </style>
 </head>
 <body>
   <div class="container">
-
     <header>
-      <h1>Top 10 Films</h1>
+      <div class="eyebrow">NYC Cinema Lab</div>
+      <div class="header-row">
+        <h1>This Weekend in NYC</h1>
+      </div>
       <div class="meta-line" id="metaLine"></div>
     </header>
 
+    <section class="controls" id="controls" aria-label="Filter screenings" hidden>
+      <div class="control-group" id="dayFilters"></div>
+      <div class="control-group">
+        <button type="button" class="pill pill-celluloid" id="filmOnlyBtn">35mm / 70mm</button>
+        <select class="select-venue" id="venueSelect" aria-label="Filter by theater">
+          <option value="">All Theaters</option>
+        </select>
+        <button type="button" class="pill active" id="scopeBtn">Top 10</button>
+        <button type="button" class="pill" id="watchedBtn">Show Watched</button>
+      </div>
+    </section>
+
     <main id="list" class="top-list"></main>
 
-    <footer>Ranked for your taste, refreshed every Friday morning.</footer>
-
+    <footer>
+      <span>Hybrid taste ranker · Refreshed every Friday morning</span>
+      <span id="updatedAt"></span>
+    </footer>
   </div>
 
   <script>
-    // -------------------------------------------------------------------------
-    // Film data: fetched from screenings.json (regenerated weekly by
-    // update_screenings.py), not embedded in this page. The JSON holds unique
-    // films ranked 1..N by taste match; this page shows the top 10.
-    // -------------------------------------------------------------------------
+    const state = {
+      payload: null,
+      day: 'ALL',
+      venue: '',
+      celluloidOnly: false,
+      showAll: false,
+      includeWatched: false,
+    };
+
     const listElem = document.getElementById('list');
+    const controlsElem = document.getElementById('controls');
+    const dayFiltersElem = document.getElementById('dayFilters');
+    const venueSelect = document.getElementById('venueSelect');
+    const filmOnlyBtn = document.getElementById('filmOnlyBtn');
+    const scopeBtn = document.getElementById('scopeBtn');
+    const watchedBtn = document.getElementById('watchedBtn');
 
     function esc(s) {
       return String(s == null ? '' : s)
@@ -294,63 +603,198 @@
         .replace(/"/g, '&quot;');
     }
 
-    async function load() {
-      let films = [];
-      try {
-        const res = await fetch('screenings.json', {cache: 'no-store'});
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        const payload = await res.json();
-        films = (payload.films || []).slice(0, 10);
-        const metaLine = document.getElementById('metaLine');
-        if (metaLine) {
-          metaLine.textContent = payload.weekend ? 'Weekend of ' + payload.weekend : '';
+    function hashString(str) {
+      let h = 2166136261;
+      for (let i = 0; i < str.length; i++) {
+        h ^= str.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return Math.abs(h);
+    }
+
+    function buildFallbackSvg(title, director, year) {
+      const palettes = [
+        { bg: '#0b080a', primary: '#e05a47', accent: '#e5a93c' },
+        { bg: '#080c12', primary: '#4ea1f3', accent: '#f3ebd7' },
+        { bg: '#0f0a07', primary: '#e5a93c', accent: '#c9d1e0' },
+        { bg: '#090e0e', primary: '#2ec4b6', accent: '#e5a93c' },
+      ];
+      const p = palettes[hashString(title || '') % palettes.length];
+      const cleanTitle = esc((title || 'UNTITLED').toUpperCase().slice(0, 34));
+      const cleanMeta = esc(`${(director || 'UNKNOWN').toUpperCase().slice(0, 22)} // ${year || ''}`);
+      const fontSize = cleanTitle.length > 20 ? 11 : 14;
+      return `
+        <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(title)}">
+          <rect width="200" height="300" fill="${p.bg}"/>
+          <circle cx="100" cy="108" r="46" fill="${p.primary}" opacity="0.78"/>
+          <line x1="36" y1="204" x2="164" y2="204" stroke="${p.accent}" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="100" y="236" font-family="Instrument Serif, Georgia, serif" font-size="${fontSize}" fill="#f3ebd7" text-anchor="middle">${cleanTitle}</text>
+          <text x="100" y="258" font-family="JetBrains Mono, monospace" font-size="7" fill="${p.accent}" text-anchor="middle">${cleanMeta}</text>
+        </svg>`;
+    }
+
+    function isCelluloid(fmt) {
+      return /\b(35mm|70mm|16mm)\b/i.test(fmt || '');
+    }
+
+    function formatBadgeMarkup(fmt) {
+      if (!fmt || /^standard/i.test(fmt) || /^dcp$/i.test(fmt)) return '';
+      if (isCelluloid(fmt)) {
+        return `<span class="badge badge-celluloid">${esc(fmt)}</span>`;
+      }
+      if (/imax|dolby/i.test(fmt)) {
+        return `<span class="badge badge-imax">${esc(fmt)}</span>`;
+      }
+      return `<span class="badge badge-format">${esc(fmt)}</span>`;
+    }
+
+    function groupShowtimesByDay(showtimes, activeDay) {
+      const groups = new Map();
+      for (const raw of (showtimes || [])) {
+        const idx = raw.indexOf(':');
+        const dayPart = idx > 0 ? raw.slice(0, idx).trim() : 'Showtimes';
+        const timePart = idx > 0 ? raw.slice(idx + 1).trim() : raw.trim();
+        const shortDay = dayPart.split(/\s+/)[0].toUpperCase();
+        if (activeDay !== 'ALL' && shortDay !== activeDay) continue;
+        if (!groups.has(dayPart)) groups.set(dayPart, []);
+        groups.get(dayPart).push(timePart);
+      }
+      return groups;
+    }
+
+    function extractAvailableDays(films) {
+      const order = ['FRI', 'SAT', 'SUN', 'MON', 'TUE', 'WED', 'THU'];
+      const found = new Set();
+      for (const f of films) {
+        for (const v of (f.venues || [])) {
+          for (const st of (v.showtimes || [])) {
+            const d = st.split(/[\s:]+/)[0].toUpperCase();
+            if (order.includes(d)) found.add(d);
+          }
         }
-      } catch (e) {
-        listElem.innerHTML = '<div class="empty-state">[ SCREENING DATA UNAVAILABLE \u2014 CHECK BACK LATER ]</div>';
+      }
+      return order.filter(d => found.has(d));
+    }
+
+    function renderDayPills(days) {
+      const buttons = [{ key: 'ALL', label: 'All Weekend' }].concat(
+        days.map(d => ({ key: d, label: d[0] + d.slice(1).toLowerCase() }))
+      );
+      dayFiltersElem.innerHTML = buttons.map(b => `
+        <button type="button" class="pill ${state.day === b.key ? 'active' : ''}" data-day="${b.key}">
+          ${b.label}
+        </button>`).join('');
+      dayFiltersElem.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.day = btn.dataset.day;
+          renderDayPills(days);
+          renderList();
+        });
+      });
+    }
+
+    function renderList() {
+      const allFilms = (state.payload && state.payload.films) || [];
+      const filtered = [];
+
+      for (const film of allFilms) {
+        if (!state.includeWatched && film.seen) continue;
+        const matchingVenues = (film.venues || []).filter(v => {
+          if (state.venue && v.theater !== state.venue) return false;
+          if (state.celluloidOnly && !isCelluloid(v.format)) return false;
+          return groupShowtimesByDay(v.showtimes, state.day).size > 0;
+        });
+        if (matchingVenues.length === 0) continue;
+        filtered.push({ ...film, venues: matchingVenues });
+      }
+
+      const visible = state.showAll ? filtered : filtered.slice(0, 10);
+      const isDefaultView = state.day === 'ALL' && !state.venue && !state.celluloidOnly && !state.showAll;
+
+      if (visible.length === 0) {
+        listElem.innerHTML = '<div class="empty-state">[ NO SCREENINGS MATCH YOUR FILTERS ]</div>';
         return;
       }
 
-      if (films.length === 0) {
-        listElem.innerHTML = '<div class="empty-state">[ NO FILMS FOUND THIS WEEK ]</div>';
-        return;
-      }
+      listElem.innerHTML = visible.map((film, idx) => {
+        const displayRank = idx + 1;
+        const isHero = isDefaultView && idx === 0;
+        const fallbackSvg = buildFallbackSvg(film.title, film.director, film.year);
 
-      listElem.innerHTML = films.map(film => {
         const posterMarkup = film.poster
-          ? `<img src="${esc(film.poster)}" alt="${esc(film.title)}" loading="lazy" />`
-          : (film.svg || '<div style="width:100%;height:100%;background:#111;"></div>');
+          ? `<img src="${esc(film.poster)}" alt="${esc(film.title)} poster" loading="${isHero ? 'eager' : 'lazy'}" data-fallback="true" />`
+          : fallbackSvg;
 
-        const venuesMarkup = (film.venues || []).map(v => {
-          const chips = (v.showtimes || []).map(st =>
-            `<span class="showtime-chip">${esc(st)}</span>`).join('');
+        const metaParts = [esc(film.director || 'Unknown')];
+        if (film.year) metaParts.push(esc(film.year));
+        if (film.runtime) metaParts.push(`${esc(film.runtime)} min`);
+        if (film.genres && film.genres.length) metaParts.push(esc(film.genres.slice(0, 2).join(' / ')));
+
+        const venuesMarkup = film.venues.map(v => {
+          const dayMap = groupShowtimesByDay(v.showtimes, state.day);
+          const dayRows = Array.from(dayMap.entries()).map(([dayLabel, times]) => {
+            const chips = times.map(t => `<span class="showtime-chip">${esc(t)}</span>`).join('');
+            return `
+              <div class="day-row">
+                <span class="day-label">${esc(dayLabel)}</span>
+                <div class="showtime-chips">${chips}</div>
+              </div>`;
+          }).join('');
+
+          const theaterTitle = v.ticketUrl
+            ? `<a class="theater-link" href="${esc(v.ticketUrl)}" target="_blank" rel="noopener noreferrer">${esc(v.theater)}<span class="ext-arrow" aria-hidden="true">&#8599;</span></a>`
+            : `<span class="theater-link">${esc(v.theater)}</span>`;
+
           return `
             <div class="venue">
               <div class="venue-head">
-                <span class="theater-name">${esc(v.theater)}</span>
+                <div class="venue-left">
+                  ${theaterTitle}
+                  ${formatBadgeMarkup(v.format)}
+                </div>
                 <span class="theater-loc">${esc(v.neighborhood || '')}</span>
               </div>
-              <div class="showtime-chips">${chips}</div>
+              <div class="day-rows">${dayRows}</div>
             </div>`;
         }).join('');
 
         return `
-          <article class="film-card">
-            <div class="rank">${film.rank}</div>
+          <article class="film-card ${isHero ? 'is-hero' : ''}" data-title="${esc(film.title)}" data-director="${esc(film.director || '')}" data-year="${esc(film.year || '')}">
+            <div class="rank-col">
+              <div class="rank-num">${displayRank}</div>
+            </div>
             <div class="poster-container">${posterMarkup}</div>
             <div class="card-body">
-              <h2 class="film-title">${esc(film.title)}</h2>
-              <div class="film-meta">${esc(film.director || 'Unknown')} // ${esc(film.year || '')}</div>
-              ${film.seen ? `<span class="seen-tag">WATCHED</span>` : ''}
+              ${isHero ? '<div class="hero-badge">&#9733; Top Pick of the Weekend</div>' : ''}
+              <div class="title-row">
+                <h2 class="film-title"><span class="mobile-rank">#${displayRank}</span>${esc(film.title)}</h2>
+                ${film.seen ? '<span class="badge badge-seen">Watched</span>' : ''}
+                ${film.match_tier === 'Strong Match' && !film.seen ? '<span class="badge badge-tier">Strong Match</span>' : ''}
+              </div>
+              <div class="film-meta">${metaParts.join('<span class="meta-sep">/</span>')}</div>
+              ${film.why ? `<div class="film-why">${esc(film.why)}</div>` : ''}
               ${film.summary ? `<p class="film-summary">${esc(film.summary)}</p>` : ''}
               <div class="venues">${venuesMarkup}</div>
             </div>
           </article>`;
       }).join('');
 
-      // Add "More"/"Less" toggles only where the summary is actually truncated.
+      // Wire graceful poster fallback on broken TMDB images
+      listElem.querySelectorAll('img[data-fallback="true"]').forEach(img => {
+        img.addEventListener('error', () => {
+          const card = img.closest('.film-card');
+          if (!card) return;
+          img.parentElement.innerHTML = buildFallbackSvg(
+            card.dataset.title, card.dataset.director, card.dataset.year
+          );
+        }, { once: true });
+      });
+
+      // Add "More"/"Less" toggles only where summary is truncated
       listElem.querySelectorAll('.film-summary').forEach(el => {
         if (el.scrollHeight > el.clientHeight + 2) {
           const btn = document.createElement('button');
+          btn.type = 'button';
           btn.className = 'summary-toggle';
           btn.textContent = 'MORE';
           btn.addEventListener('click', () => {
@@ -360,6 +804,73 @@
           el.after(btn);
         }
       });
+    }
+
+    async function load() {
+      try {
+        const res = await fetch('screenings.json', { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        state.payload = await res.json();
+      } catch (e) {
+        listElem.innerHTML = '<div class="empty-state">[ SCREENING DATA UNAVAILABLE \u2014 CHECK BACK LATER ]</div>';
+        return;
+      }
+
+      const films = state.payload.films || [];
+      if (films.length === 0) {
+        listElem.innerHTML = '<div class="empty-state">[ NO FILMS FOUND THIS WEEK ]</div>';
+        return;
+      }
+
+      const venues = Array.from(new Set(
+        films.flatMap(f => (f.venues || []).map(v => v.theater)).filter(Boolean)
+      )).sort();
+
+      const metaLine = document.getElementById('metaLine');
+      const metaItems = [];
+      if (state.payload.weekend) {
+        metaItems.push(`<span><span class="meta-dot"></span>Weekend of ${esc(state.payload.weekend)}</span>`);
+      }
+      metaItems.push(`<span>${films.length} films across ${venues.length} theaters</span>`);
+      metaLine.innerHTML = metaItems.join('');
+
+      const updatedEl = document.getElementById('updatedAt');
+      if (updatedEl && state.payload.generated_at) {
+        updatedEl.textContent = `Updated ${state.payload.generated_at}`;
+      }
+
+      venueSelect.innerHTML = '<option value="">All Theaters</option>' +
+        venues.map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join('');
+
+      const days = extractAvailableDays(films);
+      renderDayPills(days);
+      controlsElem.hidden = false;
+
+      venueSelect.addEventListener('change', () => {
+        state.venue = venueSelect.value;
+        renderList();
+      });
+
+      filmOnlyBtn.addEventListener('click', () => {
+        state.celluloidOnly = !state.celluloidOnly;
+        filmOnlyBtn.classList.toggle('active', state.celluloidOnly);
+        renderList();
+      });
+
+      scopeBtn.addEventListener('click', () => {
+        state.showAll = !state.showAll;
+        scopeBtn.textContent = state.showAll ? `All (${films.length})` : 'Top 10';
+        scopeBtn.classList.toggle('active', !state.showAll);
+        renderList();
+      });
+
+      watchedBtn.addEventListener('click', () => {
+        state.includeWatched = !state.includeWatched;
+        watchedBtn.classList.toggle('active', state.includeWatched);
+        renderList();
+      });
+
+      renderList();
     }
 
     load();

@@ -1,102 +1,9 @@
 {
-  "generated_at": "2026-12-12 04:04 UTC",
-  "weekend": "December 11 – December 13",
+  "generated_at": "2026-12-18 16:41 UTC",
+  "weekend": "December 18 – December 20",
   "films": [
     {
       "rank": 1,
-      "title": "Scarface",
-      "director": "Brian De Palma",
-      "year": 1983,
-      "runtime": 170,
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "language": "en",
-      "summary": "After getting a green card in exchange for assassinating a Cuban government official, Tony Montana stakes a claim on the drug trade in Miami. Viciously murdering anyone who stands in his way, Tony eventually becomes the biggest drug lord in the state, controlling nearly all the cocaine that comes through Miami. But increased pressure from the police, wars with Colombian drug cartels and his own drug-fueled paranoia serve to fuel the flames of his eventual downfall.",
-      "why": "Shot by John A. Alonzo · Special 35mm Print screening",
-      "match_tier": "Strong Match",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/iQ5ztdjvteGeboxtmRdXEChJOHh.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "35mm Print",
-          "showtimes": [
-            "Sunday, December 13: 6:30pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "The Matrix Revolutions",
-      "director": "Lilly Wachowski",
-      "year": 2003,
-      "runtime": 129,
-      "genres": [
-        "Action",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "language": "en",
-      "summary": "The human city of Zion defends itself against the massive invasion of the machines as Neo fights to end the war at another front while also opposing the rogue Agent Smith.",
-      "why": "Starring Laurence Fishburne · Similar to The Matrix",
-      "match_tier": "Great Fit",
-      "similar_to": [
-        "The Matrix"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 10:35pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "The Stranger",
-      "director": "Orson Welles",
-      "year": 1946,
-      "runtime": 95,
-      "genres": [
-        "Thriller",
-        "Crime"
-      ],
-      "language": "en",
-      "summary": "An investigator from the War Crimes Commission travels to Connecticut to find an infamous Nazi, who may be hiding out in a small town in the guise of a distinguished professor engaged to the Supreme Court Justice’s daughter.",
-      "why": "Similar to Casablanca · Special 35mm Print screening",
-      "match_tier": "Great Fit",
-      "similar_to": [
-        "Casablanca"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/bzjoPScBLUWpSu10m3GbSbSwVhS.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "35mm Print",
-          "showtimes": [
-            "Saturday, December 12: 3:50pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "Dune: Part Three",
       "director": "Denis Villeneuve",
       "year": 2026,
@@ -112,7 +19,7 @@
       "similar_to": [
         "Dune: Part Two"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
       "seen": false,
       "venues": [
         {
@@ -120,85 +27,56 @@
           "neighborhood": "Upper West Side",
           "format": "70mm",
           "showtimes": [
-            "Friday, December 11: 2:30am",
-            "Friday, December 11: 6:00am",
-            "Friday, December 11: 9:15am",
-            "Friday, December 11: 11:30am",
-            "Friday, December 11: 12:30pm",
-            "Friday, December 11: 3:00pm"
+            "Friday, December 18: 12:00am",
+            "Friday, December 18: 2:30am",
+            "Friday, December 18: 11:30am",
+            "Friday, December 18: 12:30pm",
+            "Friday, December 18: 1:30pm",
+            "Friday, December 18: 3:00pm",
+            "Saturday, December 19: 12:00am",
+            "Saturday, December 19: 1:45am",
+            "Saturday, December 19: 2:30am",
+            "Saturday, December 19: 6:00am",
+            "Saturday, December 19: 8:00am",
+            "Saturday, December 19: 9:15am",
+            "Sunday, December 20: 1:00am",
+            "Sunday, December 20: 2:30am",
+            "Sunday, December 20: 6:00am",
+            "Sunday, December 20: 8:00am",
+            "Sunday, December 20: 9:15am",
+            "Sunday, December 20: 11:30am"
           ],
           "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "It's a Wonderful Life",
-      "director": "Frank Capra",
-      "year": 1946,
-      "runtime": 131,
-      "genres": [
-        "Drama",
-        "Family",
-        "Fantasy"
-      ],
-      "language": "en",
-      "summary": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
-      "why": "Matches your affinity for family / fantasy",
-      "match_tier": "Great Fit",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
-      "seen": false,
-      "venues": [
+        },
         {
-          "theater": "IFC Center",
-          "neighborhood": "West Village",
+          "theater": "Nitehawk Cinema",
+          "neighborhood": "Brooklyn",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 10:35am",
-            "Saturday, December 12: 1:15pm",
-            "Saturday, December 12: 4:00pm",
-            "Saturday, December 12: 6:45pm",
-            "Sunday, December 13: 10:35am",
-            "Sunday, December 13: 1:15pm",
-            "Sunday, December 13: 4:00pm",
-            "Sunday, December 13: 6:45pm"
+            "Friday, December 18: 3:15pm",
+            "Friday, December 18: 6:00pm",
+            "Friday, December 18: 6:30pm",
+            "Friday, December 18: 9:15pm",
+            "Friday, December 18: 9:45pm",
+            "Saturday, December 19: 2:15pm",
+            "Saturday, December 19: 2:30pm",
+            "Saturday, December 19: 5:35pm",
+            "Saturday, December 19: 5:50pm",
+            "Saturday, December 19: 8:55pm",
+            "Saturday, December 19: 9:10pm",
+            "Sunday, December 20: 2:15pm",
+            "Sunday, December 20: 2:30pm",
+            "Sunday, December 20: 5:35pm",
+            "Sunday, December 20: 5:50pm",
+            "Sunday, December 20: 8:55pm",
+            "Sunday, December 20: 9:10pm"
           ],
-          "ticketUrl": "https://www.ifccenter.com/"
+          "ticketUrl": "https://nitehawkcinema.com/"
         }
       ]
     },
     {
-      "rank": 6,
-      "title": "Salò, or the 120 Days of Sodom",
-      "director": "Pier Paolo Pasolini",
-      "year": 1976,
-      "runtime": 117,
-      "genres": [
-        "Horror",
-        "Drama"
-      ],
-      "language": "it",
-      "summary": "Four corrupted fascist libertines round up 9 teenage boys and girls and subject them to 120 days of sadistic physical, mental and sexual torture.",
-      "why": "Shot by Tonino Delli Colli · Special 35mm Print screening",
-      "match_tier": "Great Fit",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/xnaDdiRfZlJaTf6JRc4in40eaeI.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "35mm Print",
-          "showtimes": [
-            "Saturday, December 12: 10:40pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 2,
       "title": "Possible Love",
       "director": "Lee Chang-dong",
       "year": 2026,
@@ -222,59 +100,75 @@
           "neighborhood": "West Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 11:05am",
-            "Sunday, December 13: 11:05am"
+            "Saturday, December 19: 10:45am",
+            "Sunday, December 20: 10:45am"
           ],
           "ticketUrl": "https://www.ifccenter.com/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Happy as Lazzaro",
-      "director": "Alice Rohrwacher",
-      "year": 2018,
-      "runtime": 128,
-      "genres": [
-        "Drama",
-        "Fantasy"
-      ],
-      "language": "it",
-      "summary": "Purehearted teen Lazzaro is content living as a sharecropper in rural Italy, but an unlikely friendship with the marquise’s son will change his world.",
-      "why": "Starring Sergi López",
-      "match_tier": "Great Fit",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/j4x1O6G0cbchHQwNsEZ0DntOJMJ.jpg",
-      "seen": false,
-      "venues": [
+        },
         {
           "theater": "The Paris Theater",
           "neighborhood": "Midtown",
-          "format": "Standard DCP",
+          "format": "35mm Print",
           "showtimes": [
-            "Sunday, December 13: 10:00am"
+            "Saturday, December 19: 1:45pm",
+            "Sunday, December 20: 5:10pm"
           ],
           "ticketUrl": "https://www.paristheaternyc.com/"
         }
       ]
     },
     {
-      "rank": 9,
-      "title": "Death to Smoochy",
-      "director": "Danny DeVito",
-      "year": 2002,
-      "runtime": 109,
+      "rank": 3,
+      "title": "Hexed",
+      "director": "Jason Hand",
+      "year": 2026,
+      "runtime": 103,
       "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
+        "Animation",
+        "Adventure",
+        "Fantasy"
       ],
       "language": "en",
-      "summary": "Tells the story of Rainbow Randolph, the corrupt, costumed star of a popular children's TV show, who is fired over a bribery scandal and replaced by squeaky-clean Smoochy, a puffy fuchsia rhinoceros. As Smoochy catapults to fame - scoring hit ratings and the affections of a network executive - Randolph makes the unsuspecting rhino the target of his numerous outrageous attempts to exact revenge and reclaim his status as America's sweetheart.",
-      "why": "Starring Edward Norton · Special 35mm Print screening",
+      "summary": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "why": "Starring Hailee Steinfeld · Similar to Spirited Away & Flow",
       "match_tier": "Great Fit",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/wrwwuNLITsA5N5cVnA3ftvHFqHj.jpg",
+      "similar_to": [
+        "Spirited Away",
+        "Flow"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "AMC Lincoln Square 13",
+          "neighborhood": "Upper West Side",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Saturday, December 19: 9:00am",
+            "Sunday, December 20: 11:00am"
+          ],
+          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "The Day He Arrives",
+      "director": "Hong Sang-soo",
+      "year": 2011,
+      "runtime": 79,
+      "genres": [
+        "Drama"
+      ],
+      "language": "ko",
+      "summary": "A film director who no longer makes films arrives in Seoul to meet a close friend. When the friend doesn't show up, he wanders the city aimlessly for three days, grabbing drinks and meeting women, with each day playing out like a version of the last.",
+      "why": "Shot by Kim Hyung-koo · Similar to Parasite & The Host",
+      "match_tier": "Great Fit",
+      "similar_to": [
+        "Parasite",
+        "The Host"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/nYgTNFSFKJMDQF4mq9vt3ieJ7eQ.jpg",
       "seen": false,
       "venues": [
         {
@@ -282,46 +176,226 @@
           "neighborhood": "Lower East Side",
           "format": "35mm Print",
           "showtimes": [
-            "Sunday, December 13: 3:40pm"
+            "Sunday, December 20: 3:30pm"
           ],
           "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 10,
-      "title": "Project Hail Mary",
-      "director": "Phil Lord",
-      "year": 2026,
-      "runtime": 157,
+      "rank": 5,
+      "title": "The Thing",
+      "director": "John Carpenter",
+      "year": 1982,
+      "runtime": 109,
       "genres": [
-        "Science Fiction",
-        "Adventure",
-        "Comedy"
+        "Horror",
+        "Mystery",
+        "Science Fiction"
       ],
       "language": "en",
-      "summary": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-      "why": "Special 70mm screening",
-      "match_tier": "Wildcard",
+      "summary": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
+      "why": "Scored by Ennio Morricone",
+      "match_tier": "Great Fit",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "IFC Center",
+          "neighborhood": "West Village",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Friday, December 18: 11:59pm",
+            "Saturday, December 19: 11:59pm"
+          ],
+          "ticketUrl": "https://www.ifccenter.com/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "year": 2026,
+      "runtime": 117,
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "language": "en",
+      "summary": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+      "why": "Scored by Carter Burwell · Similar to Bugonia",
+      "match_tier": "Great Fit",
+      "similar_to": [
+        "Bugonia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
       "seen": false,
       "venues": [
         {
           "theater": "AMC Lincoln Square 13",
           "neighborhood": "Upper West Side",
-          "format": "70mm",
+          "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 10:30am",
-            "Saturday, December 12: 2:30pm",
-            "Saturday, December 12: 6:30pm",
-            "Saturday, December 12: 10:30pm",
-            "Sunday, December 13: 10:30am",
-            "Sunday, December 13: 2:30pm",
-            "Sunday, December 13: 6:30pm",
-            "Sunday, December 13: 10:30pm"
+            "Friday, December 18: 7:30pm",
+            "Saturday, December 19: 7:30pm",
+            "Sunday, December 20: 7:00am",
+            "Sunday, December 20: 7:30pm"
           ],
           "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
+        },
+        {
+          "theater": "Angelika Film Center",
+          "neighborhood": "SoHo",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Friday, December 18: 1:00pm",
+            "Friday, December 18: 3:45pm",
+            "Friday, December 18: 6:45pm",
+            "Friday, December 18: 9:30pm",
+            "Saturday, December 19: 10:15am",
+            "Saturday, December 19: 1:00pm",
+            "Saturday, December 19: 3:45pm",
+            "Saturday, December 19: 6:45pm",
+            "Saturday, December 19: 9:30pm",
+            "Sunday, December 20: 10:15am",
+            "Sunday, December 20: 1:00pm",
+            "Sunday, December 20: 3:45pm",
+            "Sunday, December 20: 6:45pm",
+            "Sunday, December 20: 9:30pm"
+          ],
+          "ticketUrl": "https://www.angelikafilmcenter.com/nyc"
+        },
+        {
+          "theater": "Nitehawk Cinema",
+          "neighborhood": "Brooklyn",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Friday, December 18: 3:15pm",
+            "Saturday, December 19: 1:40pm",
+            "Sunday, December 20: 1:40pm"
+          ],
+          "ticketUrl": "https://nitehawkcinema.com/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "NAZA",
+      "director": "Yuval Abraham",
+      "year": 2026,
+      "runtime": 77,
+      "genres": [
+        "Documentary"
+      ],
+      "language": "en",
+      "summary": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+      "why": "",
+      "match_tier": "Great Fit",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "IFC Center",
+          "neighborhood": "West Village",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Friday, December 18: 12:35pm",
+            "Saturday, December 19: 12:35pm",
+            "Sunday, December 20: 12:35pm"
+          ],
+          "ticketUrl": "https://www.ifccenter.com/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Gertrud",
+      "director": "Carl Theodor Dreyer",
+      "year": 1964,
+      "runtime": 119,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "da",
+      "summary": "Hopeless romantic Gertrud inhabits a turn-of-the-century milieu of artists and musicians, where she pursues an idealized notion of love that will always elude her. She abandons her distinguished husband and embraces an affair with a young concert pianist, who falls short of her desire for lasting affection. When an old lover returns to her life, fresh disappointments follow, and Gertrud must try to come to terms with reality.",
+      "why": "Matches your affinity for romance · Special 35mm Print screening",
+      "match_tier": "Great Fit",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/kHjqxHcJlwd5fL8G6pDuLfOCaPW.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "Metrograph",
+          "neighborhood": "Lower East Side",
+          "format": "35mm Print",
+          "showtimes": [
+            "Sunday, December 20: 1:00pm"
+          ],
+          "ticketUrl": "https://metrograph.com/nyc/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Persepolis",
+      "director": "Vincent Paronnaud",
+      "year": 2007,
+      "runtime": 95,
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "language": "fr",
+      "summary": "In 1970s Iran, Marjane 'Marji' Satrapi watches events through her young eyes and her idealistic family of a long dream being fulfilled of the hated Shah's defeat in the Iranian Revolution of 1979. However as Marji grows up, she witnesses first hand how the new Iran, now ruled by Islamic fundamentalists, has become a repressive tyranny on its own.",
+      "why": "Matches your affinity for animation · Special 35mm Print screening",
+      "match_tier": "Great Fit",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/aU8i2QAdTyRR1nYb36Gq51xXP8p.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "The Roxy Cinema",
+          "neighborhood": "Tribeca",
+          "format": "35mm Print",
+          "showtimes": [
+            "Sunday, December 20: 3:00pm"
+          ],
+          "ticketUrl": "https://www.roxycinematribeca.com/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Beauty and the Beast",
+      "director": "Gary Trousdale",
+      "year": 1991,
+      "runtime": 84,
+      "genres": [
+        "Romance",
+        "Family",
+        "Animation"
+      ],
+      "language": "en",
+      "summary": "Follow the adventures of Belle, a bright young woman who finds herself in the castle of a prince who's been turned into a mysterious beast. With the help of the castle's enchanted staff, Belle soon learns the most important lesson of all -- that true beauty comes from within.",
+      "why": "Matches your affinity for romance / family · Special 35mm Print screening",
+      "match_tier": "Great Fit",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "Metrograph",
+          "neighborhood": "Lower East Side",
+          "format": "35mm Print",
+          "showtimes": [
+            "Sunday, December 20: 11:00am"
+          ],
+          "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
@@ -352,10 +426,18 @@
           "neighborhood": "Greenwich Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 12:30pm",
-            "Friday, December 11: 2:45pm",
-            "Friday, December 11: 5:10pm",
-            "Friday, December 11: 7:30pm"
+            "Friday, December 18: 12:30pm",
+            "Friday, December 18: 2:45pm",
+            "Friday, December 18: 5:10pm",
+            "Friday, December 18: 7:30pm",
+            "Saturday, December 19: 12:30pm",
+            "Saturday, December 19: 2:45pm",
+            "Saturday, December 19: 5:10pm",
+            "Saturday, December 19: 7:30pm",
+            "Sunday, December 20: 1:30pm",
+            "Sunday, December 20: 3:45pm",
+            "Sunday, December 20: 6:00pm",
+            "Sunday, December 20: 8:15pm"
           ],
           "ticketUrl": "https://filmforum.org/now_playing"
         }
@@ -363,131 +445,6 @@
     },
     {
       "rank": 12,
-      "title": "Fatherland",
-      "director": "Christopher Menaul",
-      "year": 1994,
-      "runtime": 106,
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Action"
-      ],
-      "language": "en",
-      "summary": "Fictional account of what might have happened if Hitler had won the war. It is now the 1960s and Germany's war crimes have so far been kept a secret. Hitler wants to talk peace with the US president. An American journalist and a German homicide cop stumble into a plot to destroy all evidence of the genocide.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/8HbeLtS7FRaQ6Ys8Qf62HW1VBSn.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Film Forum",
-          "neighborhood": "Greenwich Village",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 4:10pm",
-            "Saturday, December 12: 8:15pm",
-            "Sunday, December 13: 4:10pm",
-            "Sunday, December 13: 8:15pm"
-          ],
-          "ticketUrl": "https://filmforum.org/now_playing"
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "title": "The Empty Man",
-      "director": "David Prior",
-      "year": 2020,
-      "runtime": 137,
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "language": "en",
-      "summary": "On the trail of a missing girl, an ex-cop comes across a secretive group attempting to summon a terrifying supernatural entity.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/upUqC8VT5eqNQi3jInHJ4J20Az3.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Sunday, December 13: 7:00pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "title": "Mars Attacks!",
-      "director": "Tim Burton",
-      "year": 1996,
-      "runtime": 106,
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Science Fiction"
-      ],
-      "language": "en",
-      "summary": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation.",
-      "why": "Starring Jack Nicholson · Similar to Bugonia",
-      "match_tier": "Wildcard",
-      "similar_to": [
-        "Bugonia"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/m6BxrwE9RL6ly1B7841n7UTSCQE.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "AMC Lincoln Square 13",
-          "neighborhood": "Upper West Side",
-          "format": "Dolby Cinema",
-          "showtimes": [
-            "Sunday, December 13: 7:00pm"
-          ],
-          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
-        }
-      ]
-    },
-    {
-      "rank": 15,
-      "title": "Love Exposure",
-      "director": "Sion Sono",
-      "year": 2008,
-      "runtime": 237,
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "language": "ja",
-      "summary": "The story of a teenage boy called Yu, who falls for Yoko, a girl he runs into while operating for the sake of sin as an upskirt photographer in an offshoot of the porn industry. His attempts to woo her are complicated by a spot of cross-dressing - which convinces Yoko that she is lesbian - dalliances with kung-fu and crime, and a constant struggle with the guilt that's a legacy of his Catholic upbringing.",
-      "why": "Matches your taste in Japanese comedy",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/iCjpPMQRh1jcMQl7CZ5P2fR8aXN.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "The Roxy Cinema",
-          "neighborhood": "Tribeca",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 8:00pm"
-          ],
-          "ticketUrl": "https://www.roxycinematribeca.com/"
-        }
-      ]
-    },
-    {
-      "rank": 16,
       "title": "The Muppet Christmas Carol",
       "director": "Brian Henson",
       "year": 1992,
@@ -498,8 +455,8 @@
         "Family"
       ],
       "language": "en",
-      "summary": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale of Ebenezer Scrooge, miser extraordinaire. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, these Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas.",
-      "why": "Matches your affinity for family / fantasy",
+      "summary": "The Muppets' rendition of Charles Dickens' classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas.",
+      "why": "Matches your affinity for family / fantasy · Special 35mm Print screening",
       "match_tier": "Wildcard",
       "similar_to": [],
       "poster": "https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
@@ -510,113 +467,53 @@
           "neighborhood": "West Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 1:05pm",
-            "Sunday, December 13: 7:35pm"
+            "Saturday, December 19: 10:35am",
+            "Sunday, December 20: 10:35am"
           ],
           "ticketUrl": "https://www.ifccenter.com/"
-        }
-      ]
-    },
-    {
-      "rank": 17,
-      "title": "The Debut",
-      "director": "Gene Cajayon",
-      "year": 2000,
-      "runtime": 88,
-      "genres": [
-        "Drama"
-      ],
-      "language": "en",
-      "summary": "Filipino-American high school student Ben works in a comic book shop to earn money to pay his way into Cal Arts. His father, a postman, is determined that his son, who has won a pre-med scholarship to UCLA, will become a doctor. The eighteenth birthday party of Ben's sister, Rose, sets off a comedic and touching series of events and family struggles that will in turn determine young Ben's future.",
-      "why": "Special 35mm Print screening",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/cTw0nHlXT2Wa2J1ilBrvAMnXDSO.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "AMC Lincoln Square 13",
-          "neighborhood": "Upper West Side",
-          "format": "Dolby Cinema",
-          "showtimes": [
-            "Friday, December 11: 10:00am",
-            "Friday, December 11: 1:00pm",
-            "Friday, December 11: 4:00pm",
-            "Friday, December 11: 7:00pm",
-            "Friday, December 11: 10:00pm",
-            "Saturday, December 12: 9:00am",
-            "Saturday, December 12: 10:00am",
-            "Saturday, December 12: 10:30am",
-            "Saturday, December 12: 12:00pm",
-            "Saturday, December 12: 1:00pm",
-            "Saturday, December 12: 1:30pm",
-            "Sunday, December 13: 9:00am",
-            "Sunday, December 13: 10:00am",
-            "Sunday, December 13: 10:30am",
-            "Sunday, December 13: 12:00pm",
-            "Sunday, December 13: 1:00pm",
-            "Sunday, December 13: 1:30pm"
-          ],
-          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
         },
-        {
-          "theater": "Angelika Film Center",
-          "neighborhood": "SoHo",
-          "format": "35mm Print",
-          "showtimes": [
-            "Friday, December 11: 11:00am",
-            "Friday, December 11: 1:30pm",
-            "Friday, December 11: 4:15pm",
-            "Friday, December 11: 7:00pm",
-            "Friday, December 11: 9:35pm",
-            "Saturday, December 12: 10:20am",
-            "Saturday, December 12: 11:45am",
-            "Saturday, December 12: 1:00pm",
-            "Saturday, December 12: 2:15pm",
-            "Saturday, December 12: 3:45pm",
-            "Saturday, December 12: 4:45pm",
-            "Sunday, December 13: 10:00am",
-            "Sunday, December 13: 11:30am",
-            "Sunday, December 13: 12:40pm",
-            "Sunday, December 13: 2:00pm",
-            "Sunday, December 13: 3:15pm",
-            "Sunday, December 13: 4:30pm"
-          ],
-          "ticketUrl": "https://www.angelikafilmcenter.com/nyc"
-        }
-      ]
-    },
-    {
-      "rank": 18,
-      "title": "Jurassic Park",
-      "director": "Steven Spielberg",
-      "year": 1993,
-      "runtime": 127,
-      "genres": [
-        "Adventure",
-        "Science Fiction"
-      ],
-      "language": "en",
-      "summary": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors. However, the park is anything but amusing as the security systems go off-line and the dinosaurs escape.",
-      "why": "Special 35mm Print screening",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg",
-      "seen": false,
-      "venues": [
         {
           "theater": "Metrograph",
           "neighborhood": "Lower East Side",
           "format": "35mm Print",
           "showtimes": [
-            "Saturday, December 12: 11:00am"
+            "Saturday, December 19: 11:00am"
           ],
           "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 19,
+      "rank": 13,
+      "title": "Pather Panchali",
+      "director": "Satyajit Ray",
+      "year": 1955,
+      "runtime": 125,
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "language": "bn",
+      "summary": "Impoverished priest Harihar Ray, dreaming of a better life for himself and his family, leaves his rural Bengal village in search of work. Alone, his wife, Sarbojaya, looks after her rebellious daughter, Durga, and her young son, Apu, as well as Harihar's elderly aunt Indir. The children enjoy the small pleasures of their difficult life, while their parents suffer the daily indignities heaped upon them.",
+      "why": "Critically acclaimed repertory pick",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/frZj5djlU9hFEjMcL21RJZVuG5O.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "Metrograph",
+          "neighborhood": "Lower East Side",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Saturday, December 19: 1:00pm"
+          ],
+          "ticketUrl": "https://metrograph.com/nyc/"
+        }
+      ]
+    },
+    {
+      "rank": 14,
       "title": "Leonora in the Morning Light",
       "director": "Thor Klein",
       "year": 2025,
@@ -638,31 +535,95 @@
           "neighborhood": "Tribeca",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 4:30pm"
+            "Friday, December 18: 4:30pm"
           ],
           "ticketUrl": "https://www.roxycinematribeca.com/"
         }
       ]
     },
     {
-      "rank": 20,
-      "title": "Rex: A Dinosaur's Story",
-      "director": "Haruki Kadokawa",
-      "year": 1993,
+      "rank": 15,
+      "title": "Fatherland",
+      "director": "Christopher Menaul",
+      "year": 1994,
       "runtime": 106,
       "genres": [
-        "Family",
-        "Adventure"
+        "Drama",
+        "Thriller",
+        "Action"
       ],
-      "language": "ja",
-      "summary": "A young girl befriends an infant T-rex after her paleontologist father and estranged scientist mother discover and nurture a lost dinosaur egg.",
-      "why": "Similar to Spirited Away & My Neighbor Totoro",
+      "language": "en",
+      "summary": "Fictional account of what might have happened if Hitler had won the war. It is now the 1960s and Germany's war crimes have so far been kept a secret and Hitler wants to talk peace with the US president. An American journalist and a German homicide cop stumble into a plot to destroy all evidence of the genocide.",
+      "why": "",
       "match_tier": "Wildcard",
-      "similar_to": [
-        "Spirited Away",
-        "My Neighbor Totoro"
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/8HbeLtS7FRaQ6Ys8Qf62HW1VBSn.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "Film Forum",
+          "neighborhood": "Greenwich Village",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Friday, December 18: 1:30pm",
+            "Friday, December 18: 8:30pm",
+            "Saturday, December 19: 1:30pm",
+            "Saturday, December 19: 8:30pm",
+            "Sunday, December 20: 1:30pm",
+            "Sunday, December 20: 8:30pm"
+          ],
+          "ticketUrl": "https://filmforum.org/now_playing"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "title": "The Preacher's Wife",
+      "director": "Penny Marshall",
+      "year": 1996,
+      "runtime": 123,
+      "genres": [
+        "Family",
+        "Fantasy",
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/f7EsJ9YCIslx2pf4AGOGe8GfqgJ.jpg",
+      "language": "en",
+      "summary": "Good-natured Reverend Henry Biggs finds that his marriage to choir mistress Julia is flagging, due to his constant absence caring for the deprived neighborhood they live in. On top of all this, his church is coming under threat from property developer Joe Hamilton. In desperation, Biggs prays to God for help – which arrives in the form of an angel named Dudley.",
+      "why": "Matches your affinity for family / fantasy · Special 35mm Print screening",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/z1mU4g9poAgoDQRNLcfNdj3iiMs.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "Nitehawk Cinema",
+          "neighborhood": "Brooklyn",
+          "format": "35mm Print",
+          "showtimes": [
+            "Saturday, December 19: 11:30am",
+            "Sunday, December 20: 11:30am"
+          ],
+          "ticketUrl": "https://nitehawkcinema.com/"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "title": "Journey to the Beginning of Time",
+      "director": "Karel Zeman",
+      "year": 1955,
+      "runtime": 85,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Family"
+      ],
+      "language": "cs",
+      "summary": "Four schoolboys go on an awe-inspiring expedition back through time, where they behold landscapes and creatures that have long since vanished from the earth.",
+      "why": "Matches your affinity for fantasy / family",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/5WxNZY5D6IhZLACAZm7xUJFXDJU.jpg",
       "seen": false,
       "venues": [
         {
@@ -670,80 +631,14 @@
           "neighborhood": "Lower East Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 1:35pm",
-            "Sunday, December 13: 11:00am"
+            "Sunday, December 20: 11:00am"
           ],
           "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 21,
-      "title": "Wild Horse Nine",
-      "director": "Martin McDonagh",
-      "year": 2026,
-      "runtime": 117,
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Thriller"
-      ],
-      "language": "en",
-      "summary": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-      "why": "Scored by Carter Burwell",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "AMC Lincoln Square 13",
-          "neighborhood": "Upper West Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 10:00am",
-            "Saturday, December 12: 1:00pm",
-            "Saturday, December 12: 4:30pm",
-            "Saturday, December 12: 7:30pm",
-            "Sunday, December 13: 10:00am",
-            "Sunday, December 13: 1:45pm",
-            "Sunday, December 13: 4:30pm",
-            "Sunday, December 13: 7:30pm"
-          ],
-          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
-        },
-        {
-          "theater": "Angelika Film Center",
-          "neighborhood": "SoHo",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 11:00am",
-            "Saturday, December 12: 1:45pm",
-            "Saturday, December 12: 4:30pm",
-            "Saturday, December 12: 7:15pm",
-            "Saturday, December 12: 10:00pm",
-            "Sunday, December 13: 10:00am",
-            "Sunday, December 13: 12:35pm",
-            "Sunday, December 13: 3:15pm",
-            "Sunday, December 13: 6:15pm",
-            "Sunday, December 13: 9:00pm"
-          ],
-          "ticketUrl": "https://www.angelikafilmcenter.com/nyc"
-        },
-        {
-          "theater": "Nitehawk Cinema",
-          "neighborhood": "Brooklyn",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 4:45pm",
-            "Sunday, December 13: 4:45pm"
-          ],
-          "ticketUrl": "https://nitehawkcinema.com/"
-        }
-      ]
-    },
-    {
-      "rank": 22,
+      "rank": 18,
       "title": "Forbidden Planet",
       "director": "Fred M. Wilcox",
       "year": 1956,
@@ -765,58 +660,53 @@
           "neighborhood": "Lower East Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 8:00pm"
+            "Friday, December 18: 8:00pm"
           ],
           "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 23,
-      "title": "You Can See Everything",
-      "director": "Nathan Fielder",
-      "year": 2026,
-      "runtime": 175,
-      "genres": [
-        "Documentary"
-      ],
-      "language": "en",
-      "summary": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "why": "Critically acclaimed repertory pick",
+      "rank": 19,
+      "title": "It's a Wonderful Life 80th Anniversary",
+      "director": "Unknown",
+      "year": "Classic",
+      "runtime": null,
+      "genres": [],
+      "language": "",
+      "summary": "Playing at IFC Center.",
+      "why": "",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+      "poster": null,
       "seen": false,
       "venues": [
         {
-          "theater": "AMC Lincoln Square 13",
-          "neighborhood": "Upper West Side",
+          "theater": "IFC Center",
+          "neighborhood": "West Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 6:00pm",
-            "Saturday, December 12: 10:00pm",
-            "Sunday, December 13: 11:00am",
-            "Sunday, December 13: 6:15pm",
-            "Sunday, December 13: 10:15pm"
+            "Friday, December 18: 1:15pm",
+            "Friday, December 18: 4:00pm",
+            "Friday, December 18: 6:45pm",
+            "Friday, December 18: 9:30pm",
+            "Saturday, December 19: 10:30am",
+            "Saturday, December 19: 1:15pm",
+            "Saturday, December 19: 4:00pm",
+            "Saturday, December 19: 6:45pm",
+            "Saturday, December 19: 9:30pm",
+            "Sunday, December 20: 10:30am",
+            "Sunday, December 20: 1:20pm",
+            "Sunday, December 20: 4:10pm",
+            "Sunday, December 20: 7:00pm",
+            "Sunday, December 20: 9:45pm"
           ],
-          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
-        },
-        {
-          "theater": "Nitehawk Cinema",
-          "neighborhood": "Brooklyn",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 2:20pm",
-            "Saturday, December 12: 8:45pm",
-            "Sunday, December 13: 2:20pm",
-            "Sunday, December 13: 8:45pm"
-          ],
-          "ticketUrl": "https://nitehawkcinema.com/"
+          "ticketUrl": "https://www.ifccenter.com/"
         }
       ]
     },
     {
-      "rank": 24,
+      "rank": 20,
       "title": "AXCN: Tokyo Godfathers 20th Anniversary",
       "director": "Unknown",
       "year": "Classic",
@@ -835,103 +725,15 @@
           "neighborhood": "West Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 11:59pm",
-            "Saturday, December 12: 11:59pm"
+            "Friday, December 18: 11:45pm",
+            "Saturday, December 19: 11:45pm"
           ],
           "ticketUrl": "https://www.ifccenter.com/"
         }
       ]
     },
     {
-      "rank": 25,
-      "title": "The Texas Chain Saw Massacre: 50th Anniversary",
-      "director": "Unknown",
-      "year": "Classic",
-      "runtime": null,
-      "genres": [],
-      "language": "",
-      "summary": "Playing at IFC Center.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": null,
-      "seen": false,
-      "venues": [
-        {
-          "theater": "IFC Center",
-          "neighborhood": "West Village",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Friday, December 11: 11:40pm",
-            "Saturday, December 12: 11:40pm"
-          ],
-          "ticketUrl": "https://www.ifccenter.com/"
-        }
-      ]
-    },
-    {
-      "rank": 26,
-      "title": "Calamity",
-      "director": "Rémi Chayé",
-      "year": 2020,
-      "runtime": 82,
-      "genres": [
-        "Comedy",
-        "Animation",
-        "Family"
-      ],
-      "language": "fr",
-      "summary": "1863, a convoy in the American West, Martha Jane needs to learn how to take care of horses to drive the family wagon. Except she ends up wearing pants and cutting her hair. The scandal that its stark character provokes will force to face all the dangers in a gigantic and wild world where everything is possible.",
-      "why": "Similar to Spirited Away & Flow",
-      "match_tier": "Wildcard",
-      "similar_to": [
-        "Spirited Away",
-        "Flow"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/trAkC9cpGWB6Vr5Lmrs47Ts8zif.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Sunday, December 13: 9:45pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 27,
-      "title": "The Price of Forgiveness",
-      "director": "Mansour Sora Wade",
-      "year": 2001,
-      "runtime": 90,
-      "genres": [
-        "Drama"
-      ],
-      "language": "wo",
-      "summary": "Mythical story about a fishing village on the south coast of Senegal. Two men in the village are both in love with the same beautiful girl.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/hLACm0Igu09bWzvdAmMgaS03age.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 4:00pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 28,
+      "rank": 21,
       "title": "The Umbrellas of Cherbourg",
       "director": "Jacques Demy",
       "year": 1964,
@@ -953,14 +755,14 @@
           "neighborhood": "Lower East Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 2:30pm"
+            "Friday, December 18: 2:30pm"
           ],
           "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 29,
+      "rank": 22,
       "title": "Imitation of Life",
       "director": "Douglas Sirk",
       "year": 1959,
@@ -982,58 +784,67 @@
           "neighborhood": "Lower East Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 4:00pm"
+            "Friday, December 18: 4:00pm"
           ],
           "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 30,
-      "title": "George Michael: The Faith Tour",
-      "director": "David Austin",
+      "rank": 23,
+      "title": "La Gradiva",
+      "director": "Marine Atlan",
       "year": 2026,
-      "runtime": 113,
+      "runtime": 145,
       "genres": [
-        "Music",
-        "Documentary"
+        "Drama"
       ],
-      "language": "en",
-      "summary": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30–31 May 1988), features the 24-year-old pop star at the height of his powers.",
+      "language": "fr",
+      "summary": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
       "why": "",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
       "seen": false,
       "venues": [
         {
-          "theater": "AMC Lincoln Square 13",
-          "neighborhood": "Upper West Side",
-          "format": "IMAX",
+          "theater": "IFC Center",
+          "neighborhood": "West Village",
+          "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 6:00pm",
-            "Sunday, December 13: 2:00pm"
+            "Friday, December 18: 11:30am",
+            "Friday, December 18: 2:45pm",
+            "Friday, December 18: 6:00pm",
+            "Friday, December 18: 9:15pm",
+            "Saturday, December 19: 11:30am",
+            "Saturday, December 19: 2:45pm",
+            "Saturday, December 19: 6:00pm",
+            "Saturday, December 19: 9:15pm",
+            "Sunday, December 20: 11:30am",
+            "Sunday, December 20: 2:45pm",
+            "Sunday, December 20: 6:00pm",
+            "Sunday, December 20: 9:15pm"
           ],
-          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
+          "ticketUrl": "https://www.ifccenter.com/"
         }
       ]
     },
     {
-      "rank": 31,
-      "title": "The Tree of Life",
-      "director": "Terrence Malick",
-      "year": 2011,
-      "runtime": 139,
+      "rank": 24,
+      "title": "Christmas Eve in Miller's Point",
+      "director": "Tyler Taormina",
+      "year": 2024,
+      "runtime": 107,
       "genres": [
         "Drama",
-        "Fantasy"
+        "Comedy"
       ],
       "language": "en",
-      "summary": "The impressionistic story of a Texas family in the 1950s. The film follows the life journey of the eldest son, Jack, through the innocence of childhood to his disillusioned adult years as he tries to reconcile a complicated relationship with his father. Jack finds himself a lost soul in the modern world, seeking answers to the origins and meaning of life while questioning the existence of faith.",
-      "why": "Matches your affinity for fantasy · Special 35mm Print screening",
+      "summary": "A family gathers on Christmas Eve for what could be the last holiday in their ancestral home. As the night wears on and tensions arise, one of the teenagers sneaks out with her friends to claim the wintry suburb for her own.",
+      "why": "Special 35mm Print screening",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/l8cwuB5WJSoj4uMAsnzuHBOMaSJ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tJ5q6TbdRtoXDqXdkbg4aGGLLkC.jpg",
       "seen": false,
       "venues": [
         {
@@ -1041,14 +852,47 @@
           "neighborhood": "Tribeca",
           "format": "35mm Print",
           "showtimes": [
-            "Saturday, December 12: 1:30pm"
+            "Sunday, December 20: 5:15pm"
           ],
           "ticketUrl": "https://www.roxycinematribeca.com/"
         }
       ]
     },
     {
-      "rank": 32,
+      "rank": 25,
+      "title": "The Black Ball",
+      "director": "Denis Malleval",
+      "year": 2015,
+      "runtime": 93,
+      "genres": [
+        "Drama",
+        "TV Movie",
+        "Comedy"
+      ],
+      "language": "fr",
+      "summary": "Married with a family and professionally successful, Vincent Ferreira has all he needs to be happy. Sensitive about his modest origins, he dreams of joining the local upmarket club attended by the town big wigs. But with each election, his bad luck prevents him from being admitted.",
+      "why": "Special 35mm Print screening",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/erWcLV0PSo2jED7dBlzeBkDReJk.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "The Paris Theater",
+          "neighborhood": "Midtown",
+          "format": "35mm Print",
+          "showtimes": [
+            "Friday, December 18: 2:10pm",
+            "Friday, December 18: 6:00pm",
+            "Saturday, December 19: 9:15pm",
+            "Sunday, December 20: 9:05pm"
+          ],
+          "ticketUrl": "https://www.paristheaternyc.com/"
+        }
+      ]
+    },
+    {
+      "rank": 26,
       "title": "Split Rock",
       "director": "Ryan Glover",
       "year": 2026,
@@ -1073,29 +917,89 @@
           "neighborhood": "Tribeca",
           "format": "35mm Print",
           "showtimes": [
-            "Friday, December 11: 9:30pm"
+            "Friday, December 18: 9:30pm"
           ],
           "ticketUrl": "https://www.roxycinematribeca.com/"
         }
       ]
     },
     {
-      "rank": 33,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "director": "Francis Lawrence",
-      "year": 2026,
-      "runtime": 159,
+      "rank": 27,
+      "title": "The Pink Panther",
+      "director": "Shawn Levy",
+      "year": 2006,
+      "runtime": 93,
       "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
+        "Comedy",
+        "Mystery",
+        "Crime"
       ],
       "language": "en",
-      "summary": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "why": "Starring Ralph Fiennes",
+      "summary": "When the coach of the France football team is killed by a poisoned dart in the stadium at the end of a game, and his huge, expensive ring with the Pink Panther diamond  disappears, the ambitious Chief Inspector Dreyfus assigns the worst police inspector – Jacques Clouseau – to the case.",
+      "why": "Matches your affinity for family",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/57ViRkdsddHLK32W8Nf3ZPLSAu4.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "Film Forum",
+          "neighborhood": "Greenwich Village",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Sunday, December 20: 11:00am"
+          ],
+          "ticketUrl": "https://filmforum.org/now_playing"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "title": "Isaiah’s Phone",
+      "director": "Frédéric Da",
+      "year": 2025,
+      "runtime": 71,
+      "genres": [
+        "Drama"
+      ],
+      "language": "en",
+      "summary": "In April 2022, a student at Milbrook High filmed himself committing a horrific act of violence.  His phone was seized by police as evidence.  Its contents have remained unseen... until now.",
+      "why": "Similar to Requiem for a Dream",
+      "match_tier": "Wildcard",
+      "similar_to": [
+        "Requiem for a Dream"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/kdH4l668gvzkNB8lSAw5VlkGtg5.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "The Roxy Cinema",
+          "neighborhood": "Tribeca",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Sunday, December 20: 8:00pm"
+          ],
+          "ticketUrl": "https://www.roxycinematribeca.com/"
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "title": "The Debut",
+      "director": "Jesse Eisenberg",
+      "year": 2026,
+      "runtime": 105,
+      "genres": [
+        "Music",
+        "Comedy",
+        "Drama"
+      ],
+      "language": "en",
+      "summary": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+      "why": "Starring Julianne Moore · Special 35mm Print screening",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
       "seen": false,
       "venues": [
         {
@@ -1103,99 +1007,117 @@
           "neighborhood": "Upper West Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 9:00am",
-            "Saturday, December 12: 12:00pm",
-            "Saturday, December 12: 3:30pm",
-            "Saturday, December 12: 7:00pm",
-            "Saturday, December 12: 10:30pm",
-            "Sunday, December 13: 9:00am",
-            "Sunday, December 13: 12:00pm",
-            "Sunday, December 13: 3:30pm",
-            "Sunday, December 13: 7:00pm",
-            "Sunday, December 13: 10:30pm"
+            "Friday, December 18: 1:00pm",
+            "Friday, December 18: 3:00pm",
+            "Friday, December 18: 4:00pm",
+            "Friday, December 18: 6:00pm",
+            "Friday, December 18: 7:00pm",
+            "Friday, December 18: 9:00pm",
+            "Saturday, December 19: 7:00am",
+            "Saturday, December 19: 9:15am",
+            "Saturday, December 19: 10:00am",
+            "Saturday, December 19: 1:00pm",
+            "Saturday, December 19: 3:00pm",
+            "Saturday, December 19: 4:00pm",
+            "Sunday, December 20: 7:00am",
+            "Sunday, December 20: 10:00am",
+            "Sunday, December 20: 1:00pm",
+            "Sunday, December 20: 2:00pm",
+            "Sunday, December 20: 4:00pm",
+            "Sunday, December 20: 5:00pm"
           ],
           "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
-        }
-      ]
-    },
-    {
-      "rank": 34,
-      "title": "The Devils",
-      "director": "Ken Russell",
-      "year": 1971,
-      "runtime": 112,
-      "genres": [
-        "Drama",
-        "History",
-        "Horror"
-      ],
-      "language": "en",
-      "summary": "In 1634 France, charismatic Father Urbain Grandier becomes the target of sexually depraved Sister Jeanne's accusations of witchcraft, which corrupt officials of church and state are all too happy to exploit.​​​​​​​​​​​​​​​​",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "IFC Center",
-          "neighborhood": "West Village",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 3:30pm",
-            "Saturday, December 12: 9:40pm",
-            "Sunday, December 13: 3:30pm",
-            "Sunday, December 13: 9:40pm"
-          ],
-          "ticketUrl": "https://www.ifccenter.com/"
         },
         {
-          "theater": "Nitehawk Cinema",
-          "neighborhood": "Brooklyn",
-          "format": "Standard DCP",
+          "theater": "Angelika Film Center",
+          "neighborhood": "SoHo",
+          "format": "35mm Print",
           "showtimes": [
-            "Saturday, December 12: 10:00pm",
-            "Sunday, December 13: 10:00pm"
+            "Friday, December 18: 12:25pm",
+            "Friday, December 18: 1:00pm",
+            "Friday, December 18: 1:30pm",
+            "Friday, December 18: 2:50pm",
+            "Friday, December 18: 3:30pm",
+            "Friday, December 18: 5:20pm",
+            "Saturday, December 19: 10:00am",
+            "Saturday, December 19: 10:45am",
+            "Saturday, December 19: 11:35am",
+            "Saturday, December 19: 12:35pm",
+            "Saturday, December 19: 1:25pm",
+            "Saturday, December 19: 2:10pm",
+            "Sunday, December 20: 10:00am",
+            "Sunday, December 20: 10:45am",
+            "Sunday, December 20: 11:35am",
+            "Sunday, December 20: 12:35pm",
+            "Sunday, December 20: 1:25pm",
+            "Sunday, December 20: 2:10pm"
           ],
-          "ticketUrl": "https://nitehawkcinema.com/"
+          "ticketUrl": "https://www.angelikafilmcenter.com/nyc"
         }
       ]
     },
     {
-      "rank": 35,
-      "title": "Jean-Michel Basquiat",
-      "director": "Quinn Wilson",
-      "year": 2026,
-      "runtime": 95,
+      "rank": 30,
+      "title": "From Russia with Love",
+      "director": "Terence Young",
+      "year": 1963,
+      "runtime": 115,
       "genres": [
-        "Documentary"
+        "Action",
+        "Thriller",
+        "Adventure"
       ],
       "language": "en",
-      "summary": "Never-before-seen artwork, rare footage and intimate interviews with loved ones explore legendary artist Jean-Michel Basquiat's humanity beyond his work.",
+      "summary": "Agent 007 is back in the second installment of the James Bond series, this time battling a secret crime organization known as SPECTRE. Russians Rosa Klebb and Kronsteen are out to snatch a decoding device known as the Lektor, using the ravishing Tatiana to lure Bond into helping them. Bond willingly travels to meet Tatiana in Istanbul, where he must rely on his wits to escape with his life in a series of deadly encounters with the enemy.",
       "why": "",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/cajYwxP5Fj4v5fFL3Jr7EqUcLdG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ifOkjnZ9Ggn8ZkintmXs8tJC8Oe.jpg",
       "seen": false,
       "venues": [
         {
-          "theater": "IFC Center",
-          "neighborhood": "West Village",
+          "theater": "Metrograph",
+          "neighborhood": "Lower East Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 10:35am",
-            "Saturday, December 12: 12:50pm",
-            "Saturday, December 12: 7:30pm",
-            "Sunday, December 13: 10:35am",
-            "Sunday, December 13: 12:50pm",
-            "Sunday, December 13: 7:30pm"
+            "Sunday, December 20: 5:00pm"
           ],
-          "ticketUrl": "https://www.ifccenter.com/"
+          "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 36,
+      "rank": 31,
+      "title": "Metropolitan",
+      "director": "Whit Stillman",
+      "year": 1990,
+      "runtime": 99,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "language": "en",
+      "summary": "A radical student is adopted by a group of young New Yorkers, serves as a catalyst to alter his and their lives. Gathering in a Manhattan apartment, the group of friends meet to discuss social mobility, Fourier's socialism and play bridge in their cocoon of upper-class society - until they are joined by a man with a critical view of their way of life.",
+      "why": "Matches your affinity for romance",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/852ZwTRj9tRxkGOT0Pu0Ep8yimk.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "Metrograph",
+          "neighborhood": "Lower East Side",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Saturday, December 19: 4:45pm"
+          ],
+          "ticketUrl": "https://metrograph.com/nyc/"
+        }
+      ]
+    },
+    {
+      "rank": 32,
       "title": "Club Kid",
       "director": "Jordan Firstman",
       "year": 2026,
@@ -1217,14 +1139,9 @@
           "neighborhood": "Upper West Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 9:45am",
-            "Saturday, December 12: 4:45pm",
-            "Saturday, December 12: 7:45pm",
-            "Saturday, December 12: 10:45pm",
-            "Sunday, December 13: 10:45am",
-            "Sunday, December 13: 4:45pm",
-            "Sunday, December 13: 7:45pm",
-            "Sunday, December 13: 10:45pm"
+            "Friday, December 18: 10:30pm",
+            "Saturday, December 19: 10:30pm",
+            "Sunday, December 20: 10:15pm"
           ],
           "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
         },
@@ -1233,16 +1150,20 @@
           "neighborhood": "SoHo",
           "format": "35mm Print",
           "showtimes": [
-            "Saturday, December 12: 10:30am",
-            "Saturday, December 12: 1:20pm",
-            "Saturday, December 12: 4:10pm",
-            "Saturday, December 12: 7:10pm",
-            "Saturday, December 12: 10:00pm",
-            "Sunday, December 13: 10:30am",
-            "Sunday, December 13: 1:20pm",
-            "Sunday, December 13: 4:10pm",
-            "Sunday, December 13: 7:10pm",
-            "Sunday, December 13: 10:00pm"
+            "Friday, December 18: 1:15pm",
+            "Friday, December 18: 4:05pm",
+            "Friday, December 18: 7:15pm",
+            "Friday, December 18: 10:00pm",
+            "Saturday, December 19: 10:55am",
+            "Saturday, December 19: 1:40pm",
+            "Saturday, December 19: 4:30pm",
+            "Saturday, December 19: 7:15pm",
+            "Saturday, December 19: 10:05pm",
+            "Sunday, December 20: 10:20am",
+            "Sunday, December 20: 1:05pm",
+            "Sunday, December 20: 4:00pm",
+            "Sunday, December 20: 6:50pm",
+            "Sunday, December 20: 9:35pm"
           ],
           "ticketUrl": "https://www.angelikafilmcenter.com/nyc"
         },
@@ -1251,35 +1172,34 @@
           "neighborhood": "Brooklyn",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 11:30am",
-            "Saturday, December 12: 4:15pm",
-            "Saturday, December 12: 7:00pm",
-            "Saturday, December 12: 9:45pm",
-            "Sunday, December 13: 11:30am",
-            "Sunday, December 13: 4:15pm",
-            "Sunday, December 13: 7:00pm",
-            "Sunday, December 13: 9:45pm"
+            "Friday, December 18: 3:30pm",
+            "Friday, December 18: 9:00pm",
+            "Saturday, December 19: 4:25pm",
+            "Saturday, December 19: 9:45pm",
+            "Sunday, December 20: 4:25pm",
+            "Sunday, December 20: 9:45pm"
           ],
           "ticketUrl": "https://nitehawkcinema.com/"
         }
       ]
     },
     {
-      "rank": 37,
-      "title": "The History of Concrete",
-      "director": "John Wilson",
-      "year": 2026,
-      "runtime": 101,
+      "rank": 33,
+      "title": "The Devils",
+      "director": "Ken Russell",
+      "year": 1971,
+      "runtime": 112,
       "genres": [
-        "Documentary",
-        "Comedy"
+        "Drama",
+        "History",
+        "Horror"
       ],
       "language": "en",
-      "summary": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete.",
-      "why": "Starring Timothée Chalamet",
+      "summary": "In 17th-century Loudun, charismatic priest Father Grandier becomes the target of a political and religious conspiracy when Sister Jeanne’s obsession sparks accusations of possession and witchcraft, unleashing mass hysteria and a shocking struggle for power.",
+      "why": "",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
       "seen": false,
       "venues": [
         {
@@ -1287,259 +1207,22 @@
           "neighborhood": "West Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 3:10pm",
-            "Saturday, December 12: 8:35pm",
-            "Saturday, December 12: 9:45pm",
-            "Sunday, December 13: 3:10pm",
-            "Sunday, December 13: 8:35pm",
-            "Sunday, December 13: 9:45pm"
+            "Friday, December 18: 2:10pm",
+            "Friday, December 18: 7:10pm",
+            "Friday, December 18: 9:45pm",
+            "Saturday, December 19: 2:10pm",
+            "Saturday, December 19: 7:10pm",
+            "Saturday, December 19: 9:45pm",
+            "Sunday, December 20: 2:10pm",
+            "Sunday, December 20: 7:10pm",
+            "Sunday, December 20: 9:50pm"
           ],
           "ticketUrl": "https://www.ifccenter.com/"
         }
       ]
     },
     {
-      "rank": 38,
-      "title": "To Hold a Mountain",
-      "director": "Biljana Tutorov",
-      "year": 2026,
-      "runtime": 105,
-      "genres": [
-        "Documentary"
-      ],
-      "language": "sr",
-      "summary": "In the remote highlands of Montenegro, a shepherd mother and daughter proudly defend their ancestral mountain from the threat of becoming a NATO military training ground, stirring memories of the violence that shattered their family.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Film Forum",
-          "neighborhood": "Greenwich Village",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Friday, December 11: 12:40pm",
-            "Friday, December 11: 3:00pm",
-            "Friday, December 11: 5:30pm",
-            "Friday, December 11: 7:50pm"
-          ],
-          "ticketUrl": "https://filmforum.org/now_playing"
-        }
-      ]
-    },
-    {
-      "rank": 39,
-      "title": "Elsinore",
-      "director": "Simon Stone",
-      "year": 2026,
-      "runtime": 111,
-      "genres": [
-        "Drama"
-      ],
-      "language": "en",
-      "summary": "The true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "AMC Lincoln Square 13",
-          "neighborhood": "Upper West Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 9:45am",
-            "Saturday, December 12: 12:45pm",
-            "Saturday, December 12: 3:45pm",
-            "Saturday, December 12: 6:45pm",
-            "Saturday, December 12: 9:15pm",
-            "Sunday, December 13: 9:45am",
-            "Sunday, December 13: 12:45pm",
-            "Sunday, December 13: 3:45pm",
-            "Sunday, December 13: 6:45pm",
-            "Sunday, December 13: 9:45pm"
-          ],
-          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
-        },
-        {
-          "theater": "Angelika Film Center",
-          "neighborhood": "SoHo",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 10:35am",
-            "Saturday, December 12: 1:15pm",
-            "Saturday, December 12: 4:00pm",
-            "Saturday, December 12: 6:45pm",
-            "Saturday, December 12: 9:25pm",
-            "Sunday, December 13: 10:00am",
-            "Sunday, December 13: 12:40pm",
-            "Sunday, December 13: 3:20pm",
-            "Sunday, December 13: 9:00pm"
-          ],
-          "ticketUrl": "https://www.angelikafilmcenter.com/nyc"
-        },
-        {
-          "theater": "Nitehawk Cinema",
-          "neighborhood": "Brooklyn",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 1:40pm",
-            "Saturday, December 12: 7:25pm",
-            "Sunday, December 13: 1:40pm",
-            "Sunday, December 13: 7:25pm"
-          ],
-          "ticketUrl": "https://nitehawkcinema.com/"
-        }
-      ]
-    },
-    {
-      "rank": 40,
-      "title": "NAZA",
-      "director": "Yuval Abraham",
-      "year": 2026,
-      "runtime": 77,
-      "genres": [
-        "Documentary"
-      ],
-      "language": "en",
-      "summary": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "IFC Center",
-          "neighborhood": "West Village",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 5:35pm",
-            "Sunday, December 13: 12:55pm",
-            "Sunday, December 13: 5:35pm"
-          ],
-          "ticketUrl": "https://www.ifccenter.com/"
-        }
-      ]
-    },
-    {
-      "rank": 41,
-      "title": "Avengers: Doomsday",
-      "director": "Joe Russo",
-      "year": 2026,
-      "runtime": 152,
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "language": "en",
-      "summary": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "AMC Lincoln Square 13",
-          "neighborhood": "Upper West Side",
-          "format": "Dolby Cinema",
-          "showtimes": [
-            "Friday, December 11: 12:00am",
-            "Friday, December 11: 1:00am",
-            "Friday, December 11: 1:30am",
-            "Friday, December 11: 2:00am",
-            "Friday, December 11: 7:20am",
-            "Friday, December 11: 8:00am"
-          ],
-          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
-        }
-      ]
-    },
-    {
-      "rank": 42,
-      "title": "Chronicle of Anna Magdalena Bach",
-      "director": "Jean-Marie Straub",
-      "year": 1968,
-      "runtime": 94,
-      "genres": [
-        "Music",
-        "Drama"
-      ],
-      "language": "de",
-      "summary": "The life and music of Johann Sebastian Bach as presented by his wife, Anna.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/bABKBHPge6UHlRbTkN1hgEiuOG5.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 2:00pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 43,
-      "title": "Behemoth",
-      "director": "Zhao Liang",
-      "year": 2015,
-      "runtime": 95,
-      "genres": [
-        "Documentary"
-      ],
-      "language": "zh",
-      "summary": "Under the sun, the heavenly beauty of grasslands will soon be covered by the raging dust of mines. Facing the ashes and noises caused by heavy mining , the herdsmen have no choice but to leave as the meadow areas dwindle. In the moonlight, iron mines are brightly lit throughout the night. Workers who operate the drilling machines must stay awake. The fight is tortuous, against the machine and against themselves. Meanwhile, coal miners are busy filling trucks with coals. Wearing a coal-dust mask, they become ghostlike creatures. An endless line of trucks will transport all the coals and iron ores to the iron works. There traps another crowd of souls, being baked in hell. In the hospital, time hangs heavy on miners' hands. After decades of breathing coal dust, death is just around the corner. They are living the reality of purgatory, but there will be no paradise.",
-      "why": "Similar to Ash Is Purest White",
-      "match_tier": "Wildcard",
-      "similar_to": [
-        "Ash Is Purest White"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/aoomIXBtZUZgge8qcV0yHmEhIV1.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "AMC Lincoln Square 13",
-          "neighborhood": "Upper West Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 10:15am",
-            "Saturday, December 12: 1:15pm",
-            "Saturday, December 12: 4:15pm",
-            "Saturday, December 12: 7:15pm",
-            "Saturday, December 12: 10:15pm",
-            "Sunday, December 13: 10:15am",
-            "Sunday, December 13: 1:15pm",
-            "Sunday, December 13: 4:15pm",
-            "Sunday, December 13: 7:15pm",
-            "Sunday, December 13: 10:15pm"
-          ],
-          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
-        },
-        {
-          "theater": "Nitehawk Cinema",
-          "neighborhood": "Brooklyn",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 1:55pm",
-            "Sunday, December 13: 1:55pm"
-          ],
-          "ticketUrl": "https://nitehawkcinema.com/"
-        }
-      ]
-    },
-    {
-      "rank": 44,
+      "rank": 34,
       "title": "The Innocent",
       "director": "Louis Garrel",
       "year": 2022,
@@ -1562,51 +1245,326 @@
           "neighborhood": "Greenwich Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 12:20pm",
-            "Saturday, December 12: 3:00pm",
-            "Saturday, December 12: 5:40pm",
-            "Saturday, December 12: 8:20pm",
-            "Sunday, December 13: 1:40pm",
-            "Sunday, December 13: 4:20pm",
-            "Sunday, December 13: 7:00pm"
+            "Friday, December 18: 5:45pm",
+            "Saturday, December 19: 5:45pm",
+            "Sunday, December 20: 5:45pm"
           ],
           "ticketUrl": "https://filmforum.org/now_playing"
         }
       ]
     },
     {
-      "rank": 45,
-      "title": "Love Actually",
-      "director": "Richard Curtis",
-      "year": 2003,
-      "runtime": 135,
+      "rank": 35,
+      "title": "The Lost World",
+      "director": "Harry O. Hoyt",
+      "year": 1925,
+      "runtime": 104,
       "genres": [
-        "Comedy",
-        "Romance",
+        "Adventure",
+        "Fantasy",
         "Drama"
       ],
       "language": "en",
-      "summary": "Eight very different London couples deal with their romantic lives in various loosely interrelated tales all set during a frantic month before Christmas.",
-      "why": "Matches your affinity for romance",
+      "summary": "The first film adaptation of Sir Arthur Conan Doyle's classic novel about a land where prehistoric creatures still roam.",
+      "why": "Shot by Arthur Edeson",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/411VnWtYJdEFKiaGqJOeTmBv8th.jpg",
       "seen": false,
       "venues": [
+        {
+          "theater": "Metrograph",
+          "neighborhood": "Lower East Side",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Sunday, December 20: 1:00pm"
+          ],
+          "ticketUrl": "https://metrograph.com/nyc/"
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "title": "To Hold a Mountain",
+      "director": "Biljana Tutorov",
+      "year": 2026,
+      "runtime": 105,
+      "genres": [
+        "Documentary"
+      ],
+      "language": "sr",
+      "summary": "In the remote highlands of Montenegro, a shepherd mother and daughter proudly defend their ancestral mountain from the threat of becoming a NATO military training ground, stirring memories of the violence that shattered their family.",
+      "why": "",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "Film Forum",
+          "neighborhood": "Greenwich Village",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Friday, December 18: 12:40pm",
+            "Friday, December 18: 3:00pm",
+            "Friday, December 18: 5:30pm",
+            "Friday, December 18: 7:50pm",
+            "Saturday, December 19: 12:40pm",
+            "Saturday, December 19: 3:00pm",
+            "Saturday, December 19: 5:30pm",
+            "Saturday, December 19: 7:50pm",
+            "Sunday, December 20: 12:40pm",
+            "Sunday, December 20: 3:00pm",
+            "Sunday, December 20: 5:30pm",
+            "Sunday, December 20: 7:50pm"
+          ],
+          "ticketUrl": "https://filmforum.org/now_playing"
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "title": "Elsinore",
+      "director": "Simon Stone",
+      "year": 2026,
+      "runtime": 111,
+      "genres": [
+        "Drama"
+      ],
+      "language": "en",
+      "summary": "The true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him.",
+      "why": "",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "AMC Lincoln Square 13",
+          "neighborhood": "Upper West Side",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Friday, December 18: 12:00pm",
+            "Saturday, December 19: 7:00am",
+            "Saturday, December 19: 12:00pm",
+            "Sunday, December 20: 8:00am",
+            "Sunday, December 20: 1:30pm"
+          ],
+          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
+        },
         {
           "theater": "Nitehawk Cinema",
           "neighborhood": "Brooklyn",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 11:00am",
-            "Sunday, December 13: 11:00am"
+            "Friday, December 18: 6:15pm",
+            "Saturday, December 19: 11:00am",
+            "Saturday, December 19: 7:10pm",
+            "Sunday, December 20: 11:00am",
+            "Sunday, December 20: 7:10pm"
           ],
           "ticketUrl": "https://nitehawkcinema.com/"
         }
       ]
     },
     {
-      "rank": 46,
+      "rank": 38,
+      "title": "Orlando",
+      "director": "Sally Potter",
+      "year": 1992,
+      "runtime": 94,
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "language": "en",
+      "summary": "England, 1600. Queen Elizabeth I promises Orlando, a young nobleman obsessed with poetry, that she will grant him land and fortune if he agrees to satisfy a very particular request.",
+      "why": "Matches your affinity for fantasy",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/seRawEs8eQ8rWfkBm6QC39EQEAU.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "The Paris Theater",
+          "neighborhood": "Midtown",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Saturday, December 19: 11:00am"
+          ],
+          "ticketUrl": "https://www.paristheaternyc.com/"
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "title": "Flesh & Fuel",
+      "director": "Pierre le Gall",
+      "year": 2026,
+      "runtime": 91,
+      "genres": [
+        "Drama"
+      ],
+      "language": "fr",
+      "summary": "Étienne is a truck driver. Addicted to the road, he reduces his emotional life to anonymous and fleeting encounters in parking lots. When he meets Bartosz, a Polish truck driver, his solitary routine is turned upside down.",
+      "why": "",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/xEiyyOCR0RoKgP1wIqPEcQoRPTc.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "The Roxy Cinema",
+          "neighborhood": "Tribeca",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Saturday, December 19: 9:30pm"
+          ],
+          "ticketUrl": "https://www.roxycinematribeca.com/"
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "title": "Avengers: Doomsday",
+      "director": "Joe Russo",
+      "year": 2026,
+      "runtime": 152,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "language": "en",
+      "summary": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "why": "",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "AMC Lincoln Square 13",
+          "neighborhood": "Upper West Side",
+          "format": "Dolby Cinema",
+          "showtimes": [
+            "Friday, December 18: 12:00am",
+            "Friday, December 18: 12:30am",
+            "Friday, December 18: 12:45am",
+            "Friday, December 18: 1:00am",
+            "Friday, December 18: 1:30am",
+            "Friday, December 18: 1:45am",
+            "Saturday, December 19: 12:00am",
+            "Saturday, December 19: 12:45am",
+            "Saturday, December 19: 1:00am",
+            "Saturday, December 19: 1:15am",
+            "Saturday, December 19: 1:30am",
+            "Saturday, December 19: 2:00am",
+            "Sunday, December 20: 12:00am",
+            "Sunday, December 20: 1:00am",
+            "Sunday, December 20: 2:00am",
+            "Sunday, December 20: 7:00am",
+            "Sunday, December 20: 7:15am",
+            "Sunday, December 20: 8:00am"
+          ],
+          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "title": "Chronicle of Anna Magdalena Bach",
+      "director": "Jean-Marie Straub",
+      "year": 1968,
+      "runtime": 94,
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "language": "de",
+      "summary": "The life and music of Johann Sebastian Bach as presented by his wife, Anna.",
+      "why": "",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/bABKBHPge6UHlRbTkN1hgEiuOG5.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "Metrograph",
+          "neighborhood": "Lower East Side",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Saturday, December 19: 11:00am"
+          ],
+          "ticketUrl": "https://metrograph.com/nyc/"
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "title": "Behemoth",
+      "director": "Zhao Liang",
+      "year": 2015,
+      "runtime": 95,
+      "genres": [
+        "Documentary"
+      ],
+      "language": "zh",
+      "summary": "Under the sun, the heavenly beauty of grasslands will soon be covered by the raging dust of mines. Facing the ashes and noises caused by heavy mining , the herdsmen have no choice but to leave as the meadow areas dwindle. In the moonlight, iron mines are brightly lit throughout the night. Workers who operate the drilling machines must stay awake. The fight is tortuous, against the machine and against themselves. Meanwhile, coal miners are busy filling trucks with coals. Wearing a coal-dust mask, they become ghostlike creatures. An endless line of trucks will transport all the coals and iron ores to the iron works. There traps another crowd of souls, being baked in hell. In the hospital, time hangs heavy on miners' hands. After decades of breathing coal dust, death is just around the corner. They are living the reality of purgatory, but there will be no paradise.",
+      "why": "Similar to Ash Is Purest White",
+      "match_tier": "Wildcard",
+      "similar_to": [
+        "Ash Is Purest White"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/aoomIXBtZUZgge8qcV0yHmEhIV1.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "AMC Lincoln Square 13",
+          "neighborhood": "Upper West Side",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Friday, December 18: 12:00pm",
+            "Friday, December 18: 4:30pm",
+            "Saturday, December 19: 12:00pm",
+            "Saturday, December 19: 4:30pm",
+            "Sunday, December 20: 7:00am",
+            "Sunday, December 20: 4:30pm"
+          ],
+          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "title": "Hail Mary",
+      "director": "Jean-Luc Godard",
+      "year": 1985,
+      "runtime": 72,
+      "genres": [
+        "Drama"
+      ],
+      "language": "fr",
+      "summary": "A college student gets pregnant without having intercourse, affecting people close and unrelated to her in different ways.",
+      "why": "",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/oh1dJ1rlWqRuUa1ceRTBqEikmRF.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "Metrograph",
+          "neighborhood": "Lower East Side",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Saturday, December 19: 7:30pm"
+          ],
+          "ticketUrl": "https://metrograph.com/nyc/"
+        }
+      ]
+    },
+    {
+      "rank": 44,
       "title": "Clarissa",
       "director": "John Whitesell",
       "year": 1995,
@@ -1627,132 +1585,26 @@
           "neighborhood": "SoHo",
           "format": "35mm Print",
           "showtimes": [
-            "Friday, December 11: 10:45am",
-            "Friday, December 11: 1:40pm",
-            "Friday, December 11: 4:30pm",
-            "Friday, December 11: 7:30pm",
-            "Friday, December 11: 8:00pm"
+            "Friday, December 18: 1:40pm",
+            "Friday, December 18: 4:30pm",
+            "Friday, December 18: 8:00pm",
+            "Saturday, December 19: 10:30am",
+            "Saturday, December 19: 1:20pm",
+            "Saturday, December 19: 4:10pm",
+            "Saturday, December 19: 7:00pm",
+            "Saturday, December 19: 9:50pm",
+            "Sunday, December 20: 10:30am",
+            "Sunday, December 20: 1:20pm",
+            "Sunday, December 20: 4:10pm",
+            "Sunday, December 20: 7:00pm",
+            "Sunday, December 20: 9:55pm"
           ],
           "ticketUrl": "https://www.angelikafilmcenter.com/nyc"
         }
       ]
     },
     {
-      "rank": 47,
-      "title": "Unstoppable",
-      "director": "Tony Scott",
-      "year": 2010,
-      "runtime": 98,
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "language": "en",
-      "summary": "When a massive, unmanned locomotive roars out of control, the threat is more ominous than just a derailment. The train is laden with toxic chemicals, and an accident would decimate human life and cause an environmental disaster. The only hope of bringing the train to a safe stop is in the hands of veteran engineer Frank Barnes, and young conductor Will Colson, who must risk their lives to save those in the runaway's path. Inspired by true events.",
-      "why": "Special 35mm Print screening",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/zKvHwL0GqLOear8rTnUPSTRYY0r.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "35mm Print",
-          "showtimes": [
-            "Sunday, December 13: 1:15pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 48,
-      "title": "Violent Night 2",
-      "director": "Tommy Wirkola",
-      "year": 2026,
-      "runtime": 110,
-      "genres": [
-        "Action",
-        "Comedy"
-      ],
-      "language": "en",
-      "summary": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-      "why": "Similar to Top Gun: Maverick",
-      "match_tier": "Wildcard",
-      "similar_to": [
-        "Top Gun: Maverick"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "AMC Lincoln Square 13",
-          "neighborhood": "Upper West Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 10:45pm",
-            "Sunday, December 13: 10:45pm"
-          ],
-          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
-        }
-      ]
-    },
-    {
-      "rank": 49,
-      "title": "Ink",
-      "director": "Jamin Winans",
-      "year": 2009,
-      "runtime": 106,
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "language": "en",
-      "summary": "Invisible forces exert power over us in our sleep. A mercenary named Ink, on a literal nightmare mission, captures the spirit of 8-year-old Emma in the dream world. To save her, the dream-givers marshal all their resources, focusing on saving the soul of Emma's tragically broken father.",
-      "why": "Matches your affinity for fantasy",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/9vYyX7c8gZtxuqd6SiRukRb4gRd.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "The Paris Theater",
-          "neighborhood": "Midtown",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 1:10pm",
-            "Saturday, December 12: 4:00pm",
-            "Saturday, December 12: 7:25pm",
-            "Sunday, December 13: 1:00pm",
-            "Sunday, December 13: 4:00pm",
-            "Sunday, December 13: 7:00pm",
-            "Sunday, December 13: 9:55pm"
-          ],
-          "ticketUrl": "https://www.paristheaternyc.com/"
-        },
-        {
-          "theater": "Angelika Film Center",
-          "neighborhood": "SoHo",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 10:45am",
-            "Saturday, December 12: 1:30pm",
-            "Saturday, December 12: 4:15pm",
-            "Saturday, December 12: 7:00pm",
-            "Saturday, December 12: 9:45pm",
-            "Sunday, December 13: 11:00am",
-            "Sunday, December 13: 1:45pm",
-            "Sunday, December 13: 4:30pm",
-            "Sunday, December 13: 7:15pm",
-            "Sunday, December 13: 10:00pm"
-          ],
-          "ticketUrl": "https://www.angelikafilmcenter.com/nyc"
-        }
-      ]
-    },
-    {
-      "rank": 50,
+      "rank": 45,
       "title": "Rewind & Play",
       "director": "Alain Gomis",
       "year": 2023,
@@ -1774,105 +1626,49 @@
           "neighborhood": "Lower East Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 6:30pm"
+            "Friday, December 18: 6:30pm",
+            "Saturday, December 19: 8:30pm"
           ],
           "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 51,
-      "title": "Visitor Q",
-      "director": "Takashi Miike",
-      "year": 2001,
-      "runtime": 84,
+      "rank": 46,
+      "title": "The History of Concrete",
+      "director": "John Wilson",
+      "year": 2026,
+      "runtime": 101,
       "genres": [
-        "Comedy",
-        "Drama",
-        "Horror"
+        "Documentary",
+        "Comedy"
       ],
-      "language": "ja",
-      "summary": "In a dysfunctional family where the mother is a heroin addict and prostitute, beaten by her son, and the father is an ex-TV reporter, sleeping with his daughter and filming his son being beaten up, ‘Q’, a complete stranger enters the bizarre family, changing their lives for the better, finding a balance in their disturbing natures.",
-      "why": "Matches your taste in Japanese comedy",
+      "language": "en",
+      "summary": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete.",
+      "why": "Starring Timothée Chalamet",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/hkf41ujfmMwHdExD7q4j9DxgBDM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
       "seen": false,
       "venues": [
         {
-          "theater": "Nitehawk Cinema",
-          "neighborhood": "Brooklyn",
+          "theater": "IFC Center",
+          "neighborhood": "West Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 11:55pm"
+            "Friday, December 18: 4:45pm",
+            "Friday, December 18: 7:20pm",
+            "Saturday, December 19: 4:45pm",
+            "Saturday, December 19: 7:20pm",
+            "Sunday, December 20: 4:45pm",
+            "Sunday, December 20: 7:20pm"
           ],
-          "ticketUrl": "https://nitehawkcinema.com/"
+          "ticketUrl": "https://www.ifccenter.com/"
         }
       ]
     },
     {
-      "rank": 52,
-      "title": "Panelstory or Birth of a Community",
-      "director": "Věra Chytilová",
-      "year": 1981,
-      "runtime": 96,
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "language": "cs",
-      "summary": "An old man is wandering round a badly signposted and as yet mostly under construction Prague housing estate looking for the high rise block into which he is supposed to be moving with his daughter's family. The old granddad from the countryside likes chatting, nothing escapes his eyes and he wants to give everyone a helping hand.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/gsEeIWflZibkrBi3XprcWqxqpXa.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 6:30pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 53,
-      "title": "Fanny and Alexander",
-      "director": "Ingmar Bergman",
-      "year": 1982,
-      "runtime": 188,
-      "genres": [
-        "Fantasy",
-        "Drama",
-        "Mystery"
-      ],
-      "language": "sv",
-      "summary": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
-      "why": "Similar to The Royal Tenenbaums",
-      "match_tier": "Wildcard",
-      "similar_to": [
-        "The Royal Tenenbaums"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/hINIehr41DPZ4jB0aKoymGJML4.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Friday, December 11: 4:30pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 54,
+      "rank": 47,
       "title": "All of a Sudden",
       "director": "Ryusuke Hamaguchi",
       "year": 2026,
@@ -1893,63 +1689,64 @@
           "neighborhood": "Greenwich Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 12:15pm",
-            "Saturday, December 12: 2:30pm",
-            "Saturday, December 12: 6:30pm",
-            "Sunday, December 13: 12:15pm",
-            "Sunday, December 13: 2:30pm",
-            "Sunday, December 13: 6:30pm"
+            "Friday, December 18: 12:15pm",
+            "Friday, December 18: 4:00pm",
+            "Friday, December 18: 7:45pm",
+            "Saturday, December 19: 12:15pm",
+            "Saturday, December 19: 4:00pm",
+            "Saturday, December 19: 7:45pm",
+            "Sunday, December 20: 12:15pm",
+            "Sunday, December 20: 4:00pm",
+            "Sunday, December 20: 7:45pm"
           ],
           "ticketUrl": "https://filmforum.org/now_playing"
         }
       ]
     },
     {
-      "rank": 55,
-      "title": "Castration Movie Anthology I. Traps",
-      "director": "Louise Weard",
-      "year": 2024,
-      "runtime": 275,
+      "rank": 48,
+      "title": "Crocodile Dose",
+      "director": "Jason Waters",
+      "year": 2026,
+      "runtime": 70,
       "genres": [
-        "Comedy",
+        "Comedy"
+      ],
+      "language": "en",
+      "summary": "On their first summer back from college, best  friends Curtis, Jimmy, and Abe embark on a fantastical 24-hour odyssey of drugs and alcohol on their way to a house party hosted by Curtis’s ex-girlfriend, Jane. When their pursuit of hedonism leads to Jane and Curtis reuniting prematurely, Curtis is unable to handle his emotions and  loses touch with his relationships and reality.",
+      "why": "",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/2fLUCNV3UxL3qUwpsVvXjBJ2hQT.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "The Roxy Cinema",
+          "neighborhood": "Tribeca",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Saturday, December 19: 7:30pm"
+          ],
+          "ticketUrl": "https://www.roxycinematribeca.com/"
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "title": "Stalker",
+      "director": "Andrei Tarkovsky",
+      "year": 1979,
+      "runtime": 162,
+      "genres": [
+        "Science Fiction",
         "Drama"
       ],
-      "language": "en",
-      "summary": "Michaela 'Traps' Sinclair is a trans sex worker trying to get by in Vancouver while also mentoring her recently-out friend Adeline and making an attempt at pursuing actual motherhood. Meanwhile, lowly production assistant Turner finds himself dangerously spiraling into inceldom as his current relationship implodes.",
-      "why": "",
+      "language": "ru",
+      "summary": "Near a gray and unnamed city is the Zone, a place guarded by barbed wire and soldiers, and where the normal laws of physics are victim to frequent anomalies. A stalker guides two men into the Zone, specifically to an area in which deep-seated desires are granted.",
+      "why": "Critically acclaimed repertory pick",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/fuEOWhlPl2INV6pNSMVr6uZdy0l.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "The Roxy Cinema",
-          "neighborhood": "Tribeca",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Sunday, December 13: 6:00pm"
-          ],
-          "ticketUrl": "https://www.roxycinematribeca.com/"
-        }
-      ]
-    },
-    {
-      "rank": 56,
-      "title": "Wolf's Hole",
-      "director": "Věra Chytilová",
-      "year": 1987,
-      "runtime": 95,
-      "genres": [
-        "Drama",
-        "Horror",
-        "Science Fiction"
-      ],
-      "language": "cs",
-      "summary": "Eleven disparate adolescents, gathered for a skiing camp at an isolated winter resort, find themselves preyed upon and set against one another by their three mysterious instructors.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/1GfaK7FUqgc90peUBH4uSWIVCAr.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1qhOyf5C4s9ZdvY8d5JDx9DFMeT.jpg",
       "seen": false,
       "venues": [
         {
@@ -1957,159 +1754,14 @@
           "neighborhood": "Lower East Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 8:40pm"
+            "Saturday, December 19: 10:00pm"
           ],
           "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 57,
-      "title": "A. Rimbaud",
-      "director": "Patrick Wang",
-      "year": 2026,
-      "runtime": 175,
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "language": "en",
-      "summary": "Follows French writer Arthur Rimbaud from his schoolboy days in Charleville to his final years in Africa.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/lurwA6e2BExdp0uNrvV1XwyKMsr.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "The Roxy Cinema",
-          "neighborhood": "Tribeca",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Sunday, December 13: 12:00pm"
-          ],
-          "ticketUrl": "https://www.roxycinematribeca.com/"
-        }
-      ]
-    },
-    {
-      "rank": 58,
-      "title": "Afternoons of Solitude",
-      "director": "Albert Serra",
-      "year": 2025,
-      "runtime": 126,
-      "genres": [
-        "Documentary"
-      ],
-      "language": "es",
-      "summary": "The life of the bullfighter Andrés Roca Rey during a day of bullfighting, from the moment he dresses up to the moment he undresses.",
-      "why": "Matches your taste in Spanish documentary",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/uxmv9ySlP0KKiGZcWsU0wzy9goL.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Sunday, December 13: 1:50pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 59,
-      "title": "A Hoof Here, a Hoof There",
-      "director": "Věra Chytilová",
-      "year": 1989,
-      "runtime": 129,
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "language": "cs",
-      "summary": "A striking generational tragicomedy, A Hoof Here, a Hoof There is a caustic group portrait of pals who enjoy a tipple, all kinds of hi-jinks and no-strings sexual adventures. Auditor Pepe, vet Dědek and restaurant manager František are financially secure and enjoy life with their similarly fun-loving girlfriends—at least until the moment when the brash Pepe collapses and ends up in hospital.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/3mMIW9qpiJH9EDyVGKTgUeweRO.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Sunday, December 13: 4:20pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 60,
-      "title": "The Power of Kangwon Province",
-      "director": "Hong Sang-soo",
-      "year": 1998,
-      "runtime": 109,
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "language": "ko",
-      "summary": "After a breakup, a young woman goes to a mountain resort on vacation and falls for a married policeman. Unbeknownst to her, her ex is also vacationing there.",
-      "why": "Matches your taste in Korean drama",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/epY3t44gKpBgtPpvwm2hiuLqIi6.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 11:45am"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 61,
-      "title": "101 Dalmatians",
-      "director": "Stephen Herek",
-      "year": 1996,
-      "runtime": 103,
-      "genres": [
-        "Family",
-        "Comedy"
-      ],
-      "language": "en",
-      "summary": "An evil, high-fashion designer plots to steal Dalmatian puppies in order to make an extravagant fur coat, but instead creates an extravagant mess.",
-      "why": "Matches your affinity for family · Special 35mm Print screening",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/8o2ADoAyG796UwTjwBFjPyBz0yG.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Nitehawk Cinema",
-          "neighborhood": "Brooklyn",
-          "format": "35mm Print",
-          "showtimes": [
-            "Saturday, December 12: 11:15am",
-            "Sunday, December 13: 11:15am"
-          ],
-          "ticketUrl": "https://nitehawkcinema.com/"
-        }
-      ]
-    },
-    {
-      "rank": 62,
+      "rank": 50,
       "title": "The Day She Returns",
       "director": "Hong Sang-soo",
       "year": 2026,
@@ -2130,14 +1782,16 @@
           "neighborhood": "Lower East Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 8:00pm"
+            "Friday, December 18: 8:00pm",
+            "Saturday, December 19: 6:45pm",
+            "Sunday, December 20: 5:30pm"
           ],
           "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 63,
+      "rank": 51,
       "title": "Sorcerer",
       "director": "William Friedkin",
       "year": 1977,
@@ -2160,8 +1814,8 @@
           "neighborhood": "West Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 11:45pm",
-            "Saturday, December 12: 11:45pm"
+            "Friday, December 18: 11:40pm",
+            "Saturday, December 19: 11:40pm"
           ],
           "ticketUrl": "https://www.ifccenter.com/"
         },
@@ -2170,74 +1824,45 @@
           "neighborhood": "Lower East Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 10:00pm"
+            "Friday, December 18: 10:00pm",
+            "Sunday, December 20: 9:00pm"
           ],
           "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 64,
-      "title": "The Holy Mountain",
-      "director": "Alejandro Jodorowsky",
-      "year": 1973,
-      "runtime": 115,
+      "rank": 52,
+      "title": "Fanny and Alexander",
+      "director": "Ingmar Bergman",
+      "year": 1982,
+      "runtime": 188,
       "genres": [
-        "Drama"
+        "Fantasy",
+        "Drama",
+        "Mystery"
       ],
-      "language": "es",
-      "summary": "The Alchemist assembles together a group of people from all walks of life to represent the planets in the solar system. The occult adept's intention is to put his recruits through strange mystical rites and divest them of their worldly baggage before embarking on a trip to Lotus Island. There they ascend the Holy Mountain to displace the immortal gods who secretly rule the universe.",
-      "why": "Matches your taste in Spanish drama",
+      "language": "sv",
+      "summary": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
+      "why": "Matches your taste in Swedish fantasy",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/7mRD6D7t4Mq6A7O1FSj7wWypxQd.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/hINIehr41DPZ4jB0aKoymGJML4.jpg",
       "seen": false,
       "venues": [
         {
-          "theater": "IFC Center",
-          "neighborhood": "West Village",
+          "theater": "Metrograph",
+          "neighborhood": "Lower East Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 11:05pm",
-            "Saturday, December 12: 11:05pm"
+            "Friday, December 18: 4:30pm"
           ],
-          "ticketUrl": "https://www.ifccenter.com/"
+          "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 65,
-      "title": "Once Upon a Time in Harlem",
-      "director": "David Greaves",
-      "year": 2026,
-      "runtime": 100,
-      "genres": [
-        "Documentary"
-      ],
-      "language": "en",
-      "summary": "A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/s0RPxj5uZ13TjTPfJaSebgxtbmF.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Film Forum",
-          "neighborhood": "Greenwich Village",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 12:20pm",
-            "Saturday, December 12: 6:00pm",
-            "Sunday, December 13: 12:20pm",
-            "Sunday, December 13: 6:00pm"
-          ],
-          "ticketUrl": "https://filmforum.org/now_playing"
-        }
-      ]
-    },
-    {
-      "rank": 66,
+      "rank": 53,
       "title": "Teenage Emotions",
       "director": "Frédéric Da",
       "year": 2021,
@@ -2258,14 +1883,45 @@
           "neighborhood": "Tribeca",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 7:15pm"
+            "Friday, December 18: 7:15pm"
           ],
           "ticketUrl": "https://www.roxycinematribeca.com/"
         }
       ]
     },
     {
-      "rank": 67,
+      "rank": 54,
+      "title": "High School High",
+      "director": "Hart Bochner",
+      "year": 1996,
+      "runtime": 86,
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Romance"
+      ],
+      "language": "en",
+      "summary": "Richard Clark has just left the well-known Wellington Academy to teach at Marion Barry High School. Now, he will try to inspire the D-average students into making good grades and try to woo a fellow teacher.",
+      "why": "Matches your affinity for romance",
+      "match_tier": "Wildcard",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/rVaKt2stFzTfae2VEuTz3hlF3yC.jpg",
+      "seen": false,
+      "venues": [
+        {
+          "theater": "IFC Center",
+          "neighborhood": "West Village",
+          "format": "Standard DCP",
+          "showtimes": [
+            "Friday, December 18: 11:55pm",
+            "Saturday, December 19: 11:55pm"
+          ],
+          "ticketUrl": "https://www.ifccenter.com/"
+        }
+      ]
+    },
+    {
+      "rank": 55,
       "title": "The Cat in the Hat",
       "director": "Bo Welch",
       "year": 2003,
@@ -2288,75 +1944,71 @@
           "neighborhood": "Tribeca",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 4:15pm"
+            "Saturday, December 19: 5:30pm"
           ],
           "ticketUrl": "https://www.roxycinematribeca.com/"
         }
       ]
     },
     {
-      "rank": 68,
-      "title": "I Play Rocky",
-      "director": "Peter Farrelly",
-      "year": 2026,
-      "runtime": 128,
+      "rank": 56,
+      "title": "A Tale of the Wind",
+      "director": "Joris Ivens",
+      "year": 1989,
+      "runtime": 80,
       "genres": [
-        "Drama",
-        "History"
+        "Documentary"
       ],
-      "language": "en",
-      "summary": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
+      "language": "fr",
+      "summary": "It is an autobiographical fiction starring Ivens as an old man who has spent his life trying to \"tame the wind and harness the sea\" by capturing them on film.",
       "why": "",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/qASzOVtIGk2VDG0I4mTbKXDJXmV.jpg",
       "seen": false,
       "venues": [
         {
-          "theater": "AMC Lincoln Square 13",
-          "neighborhood": "Upper West Side",
+          "theater": "Metrograph",
+          "neighborhood": "Lower East Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 3:00pm",
-            "Sunday, December 13: 3:15pm"
+            "Sunday, December 20: 3:15pm"
           ],
-          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
+          "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 69,
-      "title": "The Parent Trap",
-      "director": "Nancy Meyers",
+      "rank": 57,
+      "title": "The Power of Kangwon Province",
+      "director": "Hong Sang-soo",
       "year": 1998,
-      "runtime": 128,
+      "runtime": 109,
       "genres": [
-        "Comedy",
-        "Family",
+        "Drama",
         "Romance"
       ],
-      "language": "en",
-      "summary": "Hallie Parker and Annie James are identical twins who were separated at a young age due to their parents' divorce. Unbeknownst to their parents, the girls are sent to the same summer camp, where they meet, discover the truth about their relationship, and come up with a plan to switch places in an effort to reunite their mother and father.",
-      "why": "Matches your affinity for family / romance",
+      "language": "ko",
+      "summary": "After a breakup, a young woman goes to a mountain resort on vacation and falls for a married policeman. Unbeknownst to her, her ex is also vacationing there.",
+      "why": "Matches your taste in Korean drama",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/p4dGmi8u9W0HHyVXcgWPoiFfKTF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/epY3t44gKpBgtPpvwm2hiuLqIi6.jpg",
       "seen": false,
       "venues": [
         {
-          "theater": "Film Forum",
-          "neighborhood": "Greenwich Village",
+          "theater": "Metrograph",
+          "neighborhood": "Lower East Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Sunday, December 13: 11:00am",
-            "Sunday, December 13: 11:05am"
+            "Saturday, December 19: 4:30pm"
           ],
-          "ticketUrl": "https://filmforum.org/now_playing"
+          "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 70,
+      "rank": 58,
       "title": "Focker In-Law",
       "director": "John Hamburg",
       "year": 2026,
@@ -2370,7 +2022,7 @@
       "why": "Starring Robert De Niro",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
       "seen": false,
       "venues": [
         {
@@ -2378,117 +2030,47 @@
           "neighborhood": "Upper West Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 9:30am",
-            "Saturday, December 12: 12:30pm",
-            "Saturday, December 12: 3:45pm",
-            "Saturday, December 12: 6:30pm",
-            "Saturday, December 12: 10:45pm",
-            "Sunday, December 13: 9:30am",
-            "Sunday, December 13: 12:30pm",
-            "Sunday, December 13: 3:00pm",
-            "Sunday, December 13: 6:00pm",
-            "Sunday, December 13: 10:45pm"
+            "Friday, December 18: 3:15pm",
+            "Friday, December 18: 6:00pm",
+            "Saturday, December 19: 3:15pm",
+            "Saturday, December 19: 6:00pm",
+            "Sunday, December 20: 4:30pm",
+            "Sunday, December 20: 7:30pm"
           ],
           "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
         }
       ]
     },
     {
-      "rank": 71,
-      "title": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
-      "director": "Louise Weard",
-      "year": 2026,
-      "runtime": 127,
+      "rank": 59,
+      "title": "The Childhood of a Leader",
+      "director": "Brady Corbet",
+      "year": 2016,
+      "runtime": 116,
       "genres": [
-        "Comedy",
         "Drama"
       ],
       "language": "en",
-      "summary": "Izzy does everything in her power to stop her partner from transitioning.",
+      "summary": "The chilling story of a young American boy living in France in 1918 whose father is working for the US government on the creation of the Treaty of Versailles. What he witnesses helps to mold his beliefs – and we witness the birth of a terrifying ego.",
       "why": "",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/yrtTSMW3qP84MEMQiYI8GJkTOAE.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xf1MGzVzEpoWrE5ztcBf7Mhu0Sz.jpg",
       "seen": false,
       "venues": [
         {
-          "theater": "The Roxy Cinema",
-          "neighborhood": "Tribeca",
+          "theater": "The Paris Theater",
+          "neighborhood": "Midtown",
           "format": "Standard DCP",
           "showtimes": [
-            "Sunday, December 13: 3:30pm"
+            "Sunday, December 20: 10:30am"
           ],
-          "ticketUrl": "https://www.roxycinematribeca.com/"
+          "ticketUrl": "https://www.paristheaternyc.com/"
         }
       ]
     },
     {
-      "rank": 72,
-      "title": "7 Women",
-      "director": "John Ford",
-      "year": 1965,
-      "runtime": 87,
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "language": "en",
-      "summary": "In a mission in China in 1935, a group of women are preyed on by Mongolian bandits, led by Warlord chief Tunga Khan.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/cD4SUHUBDpJgFc63UjANsy1cPhl.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Sunday, December 13: 12:00pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 73,
-      "title": "Killing Castro",
-      "director": "Eif Rivera",
-      "year": 2026,
-      "runtime": 113,
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "language": "en",
-      "summary": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
-      "why": "Starring Al Pacino",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Cinema Village",
-          "neighborhood": "Greenwich Village",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 2:00pm",
-            "Saturday, December 12: 4:10pm",
-            "Saturday, December 12: 6:20pm",
-            "Saturday, December 12: 8:30pm",
-            "Sunday, December 13: 2:00pm",
-            "Sunday, December 13: 4:10pm",
-            "Sunday, December 13: 6:20pm",
-            "Sunday, December 13: 8:30pm"
-          ],
-          "ticketUrl": "https://www.cinemavillage.com/"
-        }
-      ]
-    },
-    {
-      "rank": 74,
+      "rank": 60,
       "title": "Nuisance Bear",
       "director": "Gabriela Osio Vanden",
       "year": 2021,
@@ -2509,18 +2091,19 @@
           "neighborhood": "West Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 2:50pm",
-            "Saturday, December 12: 7:35pm",
-            "Saturday, December 12: 9:40pm",
-            "Sunday, December 13: 2:50pm",
-            "Sunday, December 13: 9:40pm"
+            "Friday, December 18: 2:35pm",
+            "Friday, December 18: 9:35pm",
+            "Saturday, December 19: 2:35pm",
+            "Saturday, December 19: 9:35pm",
+            "Sunday, December 20: 2:35pm",
+            "Sunday, December 20: 9:35pm"
           ],
           "ticketUrl": "https://www.ifccenter.com/"
         }
       ]
     },
     {
-      "rank": 75,
+      "rank": 61,
       "title": "Rose",
       "director": "Markus Schleinzer",
       "year": 2026,
@@ -2531,7 +2114,7 @@
         "War"
       ],
       "language": "de",
-      "summary": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions about his identity grow and they force a reckoning.",
+      "summary": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers' suspicions about his identity grow and they force a reckoning.",
       "why": "",
       "match_tier": "Wildcard",
       "similar_to": [],
@@ -2543,23 +2126,30 @@
           "neighborhood": "West Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 11:00am",
-            "Saturday, December 12: 2:30pm",
-            "Saturday, December 12: 4:50pm",
-            "Saturday, December 12: 7:15pm",
-            "Saturday, December 12: 9:35pm",
-            "Sunday, December 13: 11:30am",
-            "Sunday, December 13: 2:30pm",
-            "Sunday, December 13: 4:50pm",
-            "Sunday, December 13: 7:15pm",
-            "Sunday, December 13: 9:25pm"
+            "Friday, December 18: 12:25pm",
+            "Friday, December 18: 2:40pm",
+            "Friday, December 18: 4:55pm",
+            "Friday, December 18: 7:15pm",
+            "Friday, December 18: 9:40pm",
+            "Saturday, December 19: 10:40am",
+            "Saturday, December 19: 12:25pm",
+            "Saturday, December 19: 2:40pm",
+            "Saturday, December 19: 4:55pm",
+            "Saturday, December 19: 7:15pm",
+            "Saturday, December 19: 9:40pm",
+            "Sunday, December 20: 10:40am",
+            "Sunday, December 20: 12:25pm",
+            "Sunday, December 20: 2:40pm",
+            "Sunday, December 20: 4:55pm",
+            "Sunday, December 20: 7:15pm",
+            "Sunday, December 20: 9:40pm"
           ],
           "ticketUrl": "https://www.ifccenter.com/"
         }
       ]
     },
     {
-      "rank": 76,
+      "rank": 62,
       "title": "Josephine",
       "director": "Agnès Obadia",
       "year": 2013,
@@ -2581,15 +2171,16 @@
           "neighborhood": "West Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 4:55pm",
-            "Sunday, December 13: 4:55pm"
+            "Friday, December 18: 4:40pm",
+            "Saturday, December 19: 4:40pm",
+            "Sunday, December 20: 4:40pm"
           ],
           "ticketUrl": "https://www.ifccenter.com/"
         }
       ]
     },
     {
-      "rank": 77,
+      "rank": 63,
       "title": "Nothing Short of A Miracle",
       "director": "Unknown",
       "year": 2026,
@@ -2608,50 +2199,25 @@
           "neighborhood": "Greenwich Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 2:30pm",
-            "Friday, December 11: 4:30pm",
-            "Friday, December 11: 6:30pm",
-            "Friday, December 11: 8:30pm"
+            "Friday, December 18: 2:30pm",
+            "Friday, December 18: 4:30pm",
+            "Friday, December 18: 6:30pm",
+            "Friday, December 18: 8:30pm",
+            "Saturday, December 19: 2:30pm",
+            "Saturday, December 19: 4:30pm",
+            "Saturday, December 19: 6:30pm",
+            "Saturday, December 19: 8:30pm",
+            "Sunday, December 20: 2:30pm",
+            "Sunday, December 20: 4:30pm",
+            "Sunday, December 20: 6:30pm",
+            "Sunday, December 20: 8:30pm"
           ],
           "ticketUrl": "https://www.cinemavillage.com/"
         }
       ]
     },
     {
-      "rank": 78,
-      "title": "Union Town",
-      "director": "Barbara Kopple",
-      "year": 2026,
-      "runtime": 106,
-      "genres": [
-        "Documentary"
-      ],
-      "language": "en",
-      "summary": "Set against the backdrop of New York City, the film follows delivery industry workers as they take on some of the world s most powerful corporate giants, touching on the challenges, joys and human elements that make this movement possible.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/5idXp17Fm16c2jDaDQjyXy4XaJm.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "IFC Center",
-          "neighborhood": "West Village",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 10:45am",
-            "Saturday, December 12: 1:00pm",
-            "Saturday, December 12: 6:05pm",
-            "Sunday, December 13: 10:45am",
-            "Sunday, December 13: 1:20pm",
-            "Sunday, December 13: 6:05pm"
-          ],
-          "ticketUrl": "https://www.ifccenter.com/"
-        }
-      ]
-    },
-    {
-      "rank": 79,
+      "rank": 64,
       "title": "The Friend's House is Here",
       "director": "Hossein Keshavarz",
       "year": 2026,
@@ -2672,82 +2238,48 @@
           "neighborhood": "Greenwich Village",
           "format": "Standard DCP",
           "showtimes": [
-            "Saturday, December 12: 1:00pm",
-            "Saturday, December 12: 3:15pm",
-            "Saturday, December 12: 5:30pm",
-            "Saturday, December 12: 7:45pm",
-            "Sunday, December 13: 1:40pm",
-            "Sunday, December 13: 3:50pm",
-            "Sunday, December 13: 6:00pm",
-            "Sunday, December 13: 8:10pm"
+            "Friday, December 18: 3:30pm",
+            "Saturday, December 19: 3:30pm",
+            "Sunday, December 20: 3:30pm"
           ],
           "ticketUrl": "https://filmforum.org/now_playing"
         }
       ]
     },
     {
-      "rank": 80,
-      "title": "Kaili Blues",
-      "director": "Bi Gan",
-      "year": 2016,
-      "runtime": 113,
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "language": "zh",
-      "summary": "Chen Sheng goes off in search of his nephew who has been abandoned by his father. Along the way, he encounters numerous people from his past and also those from his future.",
-      "why": "Similar to A Touch of Sin & Ash Is Purest White",
-      "match_tier": "Wildcard",
-      "similar_to": [
-        "A Touch of Sin",
-        "Ash Is Purest White"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/qLalOYSO378lfnBLTKydoCREtdb.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "Metrograph",
-          "neighborhood": "Lower East Side",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Sunday, December 13: 9:50pm"
-          ],
-          "ticketUrl": "https://metrograph.com/nyc/"
-        }
-      ]
-    },
-    {
-      "rank": 81,
-      "title": "Return to Silent Hill",
-      "director": "Christophe Gans",
+      "rank": 65,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "director": "David Fincher",
       "year": 2026,
-      "runtime": 106,
+      "runtime": 141,
       "genres": [
-        "Horror",
-        "Mystery"
+        "Thriller",
+        "Crime",
+        "Comedy"
       ],
       "language": "en",
-      "summary": "When James receives a mysterious letter from his lost love Mary, he is drawn to Silent Hill—a once-familiar town now consumed by darkness. As he searches for her, James faces monstrous creatures and unravels a terrifying truth that will push him to the edge of his sanity.",
-      "why": "",
+      "summary": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "why": "Special 35mm Print screening",
       "match_tier": "Wildcard",
       "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/4xf7KoifUAjMbhSRcjuZv4Eu0FQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
       "seen": false,
       "venues": [
         {
-          "theater": "The Roxy Cinema",
-          "neighborhood": "Tribeca",
-          "format": "Standard DCP",
+          "theater": "The Paris Theater",
+          "neighborhood": "Midtown",
+          "format": "35mm Print",
           "showtimes": [
-            "Saturday, December 12: 6:00pm"
+            "Friday, December 18: 9:50pm",
+            "Saturday, December 19: 5:40pm",
+            "Sunday, December 20: 1:35pm"
           ],
-          "ticketUrl": "https://www.roxycinematribeca.com/"
+          "ticketUrl": "https://www.paristheaternyc.com/"
         }
       ]
     },
     {
-      "rank": 82,
+      "rank": 66,
       "title": "Godzilla",
       "director": "Gareth Edwards",
       "year": 2014,
@@ -2770,169 +2302,103 @@
           "neighborhood": "Lower East Side",
           "format": "Standard DCP",
           "showtimes": [
-            "Friday, December 11: 2:00pm"
+            "Friday, December 18: 2:00pm",
+            "Sunday, December 20: 7:20pm"
           ],
           "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 83,
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "director": "David Fincher",
-      "year": 2026,
-      "runtime": 141,
+      "rank": 67,
+      "title": "King Kong",
+      "director": "Peter Jackson",
+      "year": 2005,
+      "runtime": 188,
       "genres": [
-        "Thriller",
-        "Crime",
-        "Comedy"
-      ],
-      "language": "en",
-      "summary": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "why": "",
-      "match_tier": "Wildcard",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "seen": false,
-      "venues": [
-        {
-          "theater": "The Paris Theater",
-          "neighborhood": "Midtown",
-          "format": "Standard DCP",
-          "showtimes": [
-            "Saturday, December 12: 10:15pm"
-          ],
-          "ticketUrl": "https://www.paristheaternyc.com/"
-        }
-      ]
-    },
-    {
-      "rank": 84,
-      "title": "Paper Tiger",
-      "director": "James Gray",
-      "year": 2026,
-      "runtime": 115,
-      "genres": [
-        "Crime",
+        "Adventure",
         "Drama",
-        "Thriller"
+        "Action"
       ],
       "language": "en",
-      "summary": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-      "why": "Similar to GoodFellas",
+      "summary": "In 1933 New York, an overly ambitious movie producer coerces his cast and hired ship crew to travel to mysterious Skull Island, where they encounter Kong, a giant ape who is immediately smitten with the leading lady.",
+      "why": "Special 35mm Print screening",
       "match_tier": "Wildcard",
-      "similar_to": [
-        "GoodFellas"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "similar_to": [],
+      "poster": "https://image.tmdb.org/t/p/w500/6a2HY6UmD7XiDD3NokgaBAXEsD2.jpg",
       "seen": false,
       "venues": [
         {
-          "theater": "Nitehawk Cinema",
-          "neighborhood": "Brooklyn",
-          "format": "Standard DCP",
+          "theater": "Metrograph",
+          "neighborhood": "Lower East Side",
+          "format": "35mm Print",
           "showtimes": [
-            "Saturday, December 12: 6:00pm",
-            "Sunday, December 13: 6:00pm"
+            "Sunday, December 20: 9:20pm"
           ],
-          "ticketUrl": "https://nitehawkcinema.com/"
+          "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 85,
-      "title": "Suspiria",
-      "director": "Dario Argento",
-      "year": 1977,
-      "runtime": 99,
+      "rank": 68,
+      "title": "Magnolia",
+      "director": "Paul Thomas Anderson",
+      "year": 1999,
+      "runtime": 189,
       "genres": [
-        "Horror",
-        "Mystery"
+        "Drama"
       ],
-      "language": "it",
-      "summary": "An American newcomer to a prestigious German ballet academy comes to realize that the school is a front for something sinister amid a series of grisly murders.",
-      "why": "Written by Dario Argento",
-      "match_tier": "Great Fit",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/f4EJQrq5bKCqJK6I5moST9kur2p.jpg",
+      "language": "en",
+      "summary": "On one random day in the San Fernando Valley, a dying father, a young wife, a male caretaker, a famous lost son, a police officer in love, a boy genius, an ex-boy genius, a game show host and an estranged daughter will each become part of a dazzling multiplicity of plots, but one story.",
+      "why": "Directed by Paul Thomas Anderson · Similar to The Royal Tenenbaums & American Beauty",
+      "match_tier": "Strong Match",
+      "similar_to": [
+        "The Royal Tenenbaums",
+        "American Beauty"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/tpfC325Jk6S38VTe5dDWjWtoyxr.jpg",
       "seen": true,
       "venues": [
         {
           "theater": "Metrograph",
           "neighborhood": "Lower East Side",
-          "format": "Standard DCP",
+          "format": "35mm Print",
           "showtimes": [
-            "Saturday, December 12: 8:35pm"
+            "Saturday, December 19: 9:45pm"
           ],
           "ticketUrl": "https://metrograph.com/nyc/"
         }
       ]
     },
     {
-      "rank": 86,
-      "title": "The Odyssey",
-      "director": "Christopher Nolan",
-      "year": 2026,
-      "runtime": 173,
+      "rank": 69,
+      "title": "Spirited Away",
+      "director": "Hayao Miyazaki",
+      "year": 2001,
+      "runtime": 125,
       "genres": [
-        "Adventure",
-        "Action",
+        "Animation",
+        "Family",
         "Fantasy"
       ],
-      "language": "en",
-      "summary": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "why": "Scored by Ludwig Göransson · Special 70mm screening",
-      "match_tier": "Great Fit",
-      "similar_to": [],
-      "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "seen": true,
-      "venues": [
-        {
-          "theater": "AMC Lincoln Square 13",
-          "neighborhood": "Upper West Side",
-          "format": "70mm",
-          "showtimes": [
-            "Saturday, December 12: 10:00am",
-            "Saturday, December 12: 2:00pm",
-            "Saturday, December 12: 4:00pm",
-            "Saturday, December 12: 9:00pm",
-            "Sunday, December 13: 10:00am",
-            "Sunday, December 13: 6:30pm",
-            "Sunday, December 13: 8:45pm",
-            "Sunday, December 13: 10:45pm"
-          ],
-          "ticketUrl": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13"
-        }
-      ]
-    },
-    {
-      "rank": 87,
-      "title": "The Killer",
-      "director": "David Fincher",
-      "year": 2023,
-      "runtime": 118,
-      "genres": [
-        "Crime",
-        "Thriller"
-      ],
-      "language": "en",
-      "summary": "After a fateful miss, an assassin battles his employers, and himself, on an international manhunt he insists isn't personal.",
-      "why": "Similar to Ghost Dog: The Way of the Samurai",
-      "match_tier": "Wildcard",
+      "language": "ja",
+      "summary": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
+      "why": "Directed by Hayao Miyazaki · Similar to My Neighbor Totoro",
+      "match_tier": "Strong Match",
       "similar_to": [
-        "Ghost Dog: The Way of the Samurai"
+        "My Neighbor Totoro"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/e7Jvsry47JJQruuezjU2X1Z6J77.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
       "seen": true,
       "venues": [
         {
-          "theater": "The Paris Theater",
-          "neighborhood": "Midtown",
-          "format": "Standard DCP",
+          "theater": "The Roxy Cinema",
+          "neighborhood": "Tribeca",
+          "format": "35mm Print",
           "showtimes": [
-            "Saturday, December 12: 10:15am"
+            "Saturday, December 19: 3:00pm"
           ],
-          "ticketUrl": "https://www.paristheaternyc.com/"
+          "ticketUrl": "https://www.roxycinematribeca.com/"
         }
       ]
     }
